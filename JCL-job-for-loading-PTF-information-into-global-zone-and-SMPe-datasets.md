@@ -1,0 +1,1 @@
+**This JCL job is used to load PTF information into `GLOBAL ZONE` and SMP/E datasets**
