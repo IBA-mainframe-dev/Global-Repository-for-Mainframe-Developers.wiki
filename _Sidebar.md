@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki)
 
-**z/OS System Operating**
+**SMPe**
 
 * [Automated build PTF via JCL + REXX template](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Automated-build-PTF-via-JCL---REXX-template)
 * [JCL job for loading PTF information into global zone and SMPe datasets](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-loading-PTF-information-into-global-zone-and-SMPe-datasets)
