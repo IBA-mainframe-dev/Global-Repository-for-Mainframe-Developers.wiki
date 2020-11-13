@@ -1,0 +1,1 @@
+**This solution consists of JCL job, that execute REXX program that builds PTF dataset from input libraries**
