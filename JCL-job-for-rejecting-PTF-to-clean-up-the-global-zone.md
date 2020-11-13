@@ -1,0 +1,1 @@
+**This JCL job is used to reject PTF to clean up the `GLOBAL ZONE`**
