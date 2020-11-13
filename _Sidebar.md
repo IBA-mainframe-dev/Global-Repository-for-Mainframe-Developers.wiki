@@ -17,3 +17,8 @@
 **ISPF**
 * [ISPF commands]()
 * [ISPF work scenarios]()
+
+**HSM**
+* [HSM dataset level commands]()
+* [HSM system commands]()
+* [Restore datasets anywhere where HSM is working]()
