@@ -1,0 +1,1 @@
+**This JCL job is used to install PTF in the SMP/E `DISTRIBUTION libraries`**
