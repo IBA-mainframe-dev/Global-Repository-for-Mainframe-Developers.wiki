@@ -1,6 +1,7 @@
 **This solution consists of JCL job, that execute REXX program that builds PTF dataset from input libraries**
 
-**PTFBLD JCL job** - launches REXX script;
+**`PTFBLD JCL job`** - launches REXX script;
+[**Link to clone/download from the repository**](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/SMPe/Automated%20build%20PTF%20via%20JCL%20%2B%20REXX%20template/PTFBLD)
 ```
 //PTFBLD    JOB <JOB PARAMETERS>    
 //*----------------------------------------------------    
@@ -34,7 +35,8 @@
 //SYSTSIN   DD   DUMMY      
 ```
 
-**USER01.SAMPLE.REXX(PTFGEN)** - REXX program that builds PTF dataset from input libraries;
+**`USER01.SAMPLE.REXX(PTFGEN)`** - REXX program that builds PTF dataset from input libraries;
+[**Link to clone/download from the repository**](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/SMPe/Automated%20build%20PTF%20via%20JCL%20%2B%20REXX%20template/USER01.SAMPLE.REXX/PTFGEN)
 ```
 /* REXX */          
 /**********************************************************************/
@@ -215,4 +217,3 @@ else do
 end                                                                   
 return                      
 ```
-
