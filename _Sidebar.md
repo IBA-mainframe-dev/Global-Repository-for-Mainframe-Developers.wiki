@@ -16,7 +16,7 @@
 
 **ISPF**
 * [ISPF commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/ISPF-commands)
-* [ISPF work scenarios]()
+* [ISPF work scenarios](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/ISPF-work-scenarios)
 
 **HSM**
 * [HSM dataset level commands]()
