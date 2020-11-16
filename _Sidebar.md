@@ -24,5 +24,5 @@
 
 **HSM**
 * [HSM dataset level commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/HSM-dataset-level-commands)
-* [HSM system commands]()
+* [HSM system commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/HSM-system-commands)
 * [Restore datasets anywhere where HSM is working]()
