@@ -49,7 +49,7 @@ Script returns 1 if at least one directory/file was not found or dir/file transf
 ```
 
 **`sendLIBS.sh`**
-```
+```shell
 #!/bin/sh
 #echo reading input parameters
 INPUTFILE=$1
