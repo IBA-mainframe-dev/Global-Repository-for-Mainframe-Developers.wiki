@@ -1,4 +1,4 @@
-## This document contains various day-to-day and rare ISPF commands.
+## This document contains various day-to-day ISPF commands.
 
 ## How to find a string
 
