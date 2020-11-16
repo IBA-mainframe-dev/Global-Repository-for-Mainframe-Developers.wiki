@@ -12,7 +12,7 @@
 
 **RACF**
 * [RACF commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/RACF/RACF%20commands.md)
-* [RACF scenarios](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/RACF/RACF%20scenarios.md)
+* [RACF scenarios](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/RACF-scenarios)
 
 **ISPF**
 * [ISPF commands]()
