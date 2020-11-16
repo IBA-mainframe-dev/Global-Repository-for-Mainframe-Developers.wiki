@@ -28,6 +28,6 @@
 * [Restore datasets anywhere where HSM is working](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Restore-datasets-anywhere-where-HSM-is-working)
 
 **System operating scenarios**
-[How to include library to current LOGON session](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-include-library-to-current-LOGON-session)
-[How to make IBM Java work for TEP file tep.jnlp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-make-IBM-Java-work-for-TEP-file-tep.jnlp)
-[Migrate one or more data sets to migration volumes](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Migrate-one-or-more-data-sets-to-migration-volumes)
+* [How to include library to current LOGON session](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-include-library-to-current-LOGON-session)
+* [How to make IBM Java work for TEP file tep.jnlp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-make-IBM-Java-work-for-TEP-file-tep.jnlp)
+* [Migrate one or more data sets to migration volumes](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Migrate-one-or-more-data-sets-to-migration-volumes)
