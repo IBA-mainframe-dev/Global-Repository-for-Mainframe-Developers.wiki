@@ -1,4 +1,4 @@
-# This page contains useful day-to-day RACF commands
+## This page contains useful day-to-day RACF commands
 
 ## User Profiles
 User profiles contain security information about the userid's defined to RACF who can access (or not) the resources.
