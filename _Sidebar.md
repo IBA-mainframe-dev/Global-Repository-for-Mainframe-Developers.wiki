@@ -31,3 +31,7 @@
 * [How to include library to current LOGON session](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-include-library-to-current-LOGON-session)
 * [How to make IBM Java work for TEP file tep.jnlp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-make-IBM-Java-work-for-TEP-file-tep.jnlp)
 * [Migrate one or more data sets to migration volumes](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Migrate-one-or-more-data-sets-to-migration-volumes)
+
+**z/OS DevOps scripts**
+* [Shell script for datasets transfering from UNIX to the mainframe via ftp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Shell-script-for-datasets-transfering-from-UNIX-to-the-mainframe-via-ftp)
+* []()
