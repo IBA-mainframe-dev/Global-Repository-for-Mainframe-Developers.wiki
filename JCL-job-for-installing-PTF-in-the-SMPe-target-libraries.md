@@ -1,5 +1,7 @@
 **`APPLYPTF` - This JCL job is used to install PTF in the SMP/E `TARGET libraries`**
 
+[**Link to clone/download from the repository**](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/SMPe/JCL%20job%20for%20installing%20PTF%20in%20the%20SMPe%20target%20libraries/APPLYPTF)
+
 ```
 //APPLYPTF   JOB <JOB PARAMETERS>    
 //*----------------------------------------------------    
