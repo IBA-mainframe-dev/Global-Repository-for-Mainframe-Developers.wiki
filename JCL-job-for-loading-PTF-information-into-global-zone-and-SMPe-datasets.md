@@ -1,5 +1,7 @@
 **`RECVPTF` - This JCL job is used to load PTF information into `GLOBAL ZONE` and SMP/E datasets**
 
+[**Link to clone/download from the repository**](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/SMPe/JCL%20job%20for%20loading%20PTF%20information%20into%20global%20zone%20and%20SMPe%20datasets/RECVPTF)
+
 ```
 //RECVPTF    JOB <JOB PARAMETERS>    
 //*----------------------------------------------------    
