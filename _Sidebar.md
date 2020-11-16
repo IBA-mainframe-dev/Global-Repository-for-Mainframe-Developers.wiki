@@ -1,6 +1,6 @@
 [**GRMD Wiki Home page**](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki)
 
-**z/OS System operating**
+# z/OS System operating
 
 **SMPe**
 * [Automated build PTF via JCL + REXX template](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Automated-build-PTF-via-JCL---REXX-template)
