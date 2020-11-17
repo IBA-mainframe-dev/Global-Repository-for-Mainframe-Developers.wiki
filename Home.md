@@ -33,8 +33,6 @@ This hierarchy of repositories serves to help mainframe developers in their dail
   * [ISPF commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/ISPF-commands)
   * [ISPF work scenarios](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/ISPF-work-scenarios)
 * [z/OS network commands](https://git.icdc.io/global-repository-for-mainframe-developers/zos-system-operating/-/blob/master/zOS%20network%20commands.md)
-* [JES commands](https://git.icdc.io/global-repository-for-mainframe-developers/zos-system-operating/-/blob/master/JES%20commands.md)
-* [SDSF](https://git.icdc.io/global-repository-for-mainframe-developers/zos-system-operating/-/blob/master/SDSF%20commands.md)
 * [Batch jobs (JCLs)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Batch%20jobs%20(JCLs))
   * [How to create a Data Set or a Data Set member?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20create%20a%20Data%20Set%20or%20a%20Data%20Set%20member)
     * [Create a new member in a Data Set](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20create%20a%20Data%20Set%20or%20a%20Data%20Set%20member/Create%20a%20new%20member%20in%20a%20Data%20Set.md)
@@ -67,6 +65,8 @@ This hierarchy of repositories serves to help mainframe developers in their dail
   * [Migrate one or more data sets to migration volumes](https://git.icdc.io/global-repository-for-mainframe-developers/zos-system-operating/-/blob/master/System%20operating%20scenarios/Migrate%20one%20or%20more%20data%20sets%20to%20migration%20volumes.md)
   * [How to include library to current LOGON session](https://git.icdc.io/global-repository-for-mainframe-developers/zos-system-operating/-/blob/master/System%20operating%20scenarios/How%20to%20include%20library%20to%20current%20LOGON%20session.md)
   * [How to make IBM Java work for TEP file "tep.jnlp"](https://git.icdc.io/global-repository-for-mainframe-developers/zos-system-operating/-/blob/master/System%20operating%20scenarios/How%20to%20make%20IBM%20Java%20work%20for%20TEP%20file%20%22tep.jnlp%22.md)
+* [JES commands](https://git.icdc.io/global-repository-for-mainframe-developers/zos-system-operating/-/blob/master/JES%20commands.md)
+* [SDSF commands](https://git.icdc.io/global-repository-for-mainframe-developers/zos-system-operating/-/blob/master/SDSF%20commands.md)
 * [WLM (COMING SOON, STAY TUNED)]()
 
 # zOS Subsystem Operating
