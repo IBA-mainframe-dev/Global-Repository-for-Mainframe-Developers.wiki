@@ -1,5 +1,5 @@
 ## [GRMD Wiki Home page](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki)
-[<span style="font-size:4em;">How to join community and contribute?</span>](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-join-community-and-contribute%3F)
+[<span style="font-size:10em;">How to join community and contribute?</span>](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-join-community-and-contribute%3F)
 
 ## z/OS System operating
 
