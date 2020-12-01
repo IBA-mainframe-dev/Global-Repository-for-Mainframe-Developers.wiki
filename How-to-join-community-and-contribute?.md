@@ -1,1 +1,4 @@
 # How to join community and contribute?
+![](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/images/Contributing.png)
+
+If you want to improve the mainframe community and MF materials base - contribute to our project and make it better for all mainframe developers and users. Your help and contribution (in any amount and in any form) is very welcome! Contributing is also a great way to learn more about social coding on Github, new technologies and and their ecosystems and how to make constructive, helpful bug reports, feature requests and the noblest of all contributions: a good, clean pull request.
