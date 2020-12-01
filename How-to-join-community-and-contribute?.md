@@ -8,3 +8,42 @@ So how does contributing benefit you specifically? There's a lot of value in it,
 * Adding your own developments, which can be improved by other users (kinda code review)
 * Increase confidence
 * Community and recognition
+
+# First Contribution
+To work with the repository, you need a GitHub account. You can create it quickly [by following the link.]()
+
+<img align="right" width="300" src="" alt="fork this repository" />
+
+## Fork this repository
+
+Fork this repository by clicking on the fork button on the top of this page.
+This will create a copy of this repository in your account, where you can make your changes.
+
+## Make necessary changes and commit those changes
+
+To add your files and developments - you can go to the directory you need and select the option `Add file` > `Upload files`and select the files you want to add.
+You can also edit and add information to existing files. Try to open the files you need in a text editor and add your additions to them. Now, save the files.
+
+<img align="right" width="450" src="" alt="" />
+
+Now commit your changes using the `Commit changes` button at the bottom of the page:
+
+<img align="right" width="450" src="" alt="" />
+
+## Submit your changes for review
+
+At the top of the page is a tab `Pull request`. Click on that tab.
+
+<img style="float: right;" src="" alt="create a pull request" />
+
+Now create new pull request.
+
+<img style="float: right;" src="" alt="submit pull request" />
+
+After creating a pull request, within 24 hours we will see your additions/changes and if everything is in order - they will be added to the repository. You will get a notification email once the changes have been merged.
+
+## Where to go from here?
+
+Congrats! You just completed the standard `fork` -> `edit` -> `pull request` workflow that you'll encounter often as a contributor!
+
+You could contact us in case you need any help or have any questions. [Contuct us!](https://ibagroupit.com/contact-us/).
