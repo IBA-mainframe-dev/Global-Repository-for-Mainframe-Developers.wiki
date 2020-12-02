@@ -12,7 +12,7 @@
 * [JCL job for restoring PTF to clean up the target zone](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-restoring-PTF-to-clean-up-the-target-zone)
 
 **Mainframe automation solutions and best practices**
-* [Jenkins plug in solution (IBM z/OS Connector) for running JCL jobs and manage SCLM on mainframes](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Jenkins-plug-in-solution-(IBM-zOS-Connector)-for-running-JCL-jobs-and-manage-SCLM-on-mainframes)
+* [Jenkins plug in solution for running JCL jobs](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Jenkins-plug-in-solution-for-running-JCL-jobs)
 * [SCLM to Rocket Git migration automated scenario (COMING SOON, STAY TUNED)]()
 
 **RACF**
