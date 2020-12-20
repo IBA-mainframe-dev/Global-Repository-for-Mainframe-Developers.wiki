@@ -13,11 +13,7 @@ Through GitHub Issues, we want to add a forum component where we and everyone ca
 ### Navigation
 To navigate through the repository and search for information, you can use the sidebar (always docked on the right side of the page) with sections and wiki pages, or through the github repository itself with the classic hierarchy of directories and files. Also at the bottom of this page there is a list of content and related links.
 
-# zOS System Operating
-
-**This repository contains various commands, templates, scenarios for working with z/OS System utilities and tools**
-
-**Repository content:**
+### Repository content:
 * [Mainframe automation solutions and best practices (IN PROGRESS)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Mainframe%20automation%20solutions%20and%20best%20practices)
   * [Jenkins plug-in solution (IBM zOS Connector) for running JCL jobs and manage SCLM on mainframes](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Jenkins-plug-in-solution-(IBM-zOS-Connector)-for-running-JCL-jobs-and-manage-SCLM-on-mainframes)
   * [SCLM to Rocket Git migration | automated scenario (COMING SOON, STAY TUNED)]()
@@ -77,20 +73,12 @@ To navigate through the repository and search for information, you can use the s
   * [How to convert hexadecimal date to a readable date on z/OS?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20convert%20hexadecimal%20date%20to%20a%20readable%20date%20on%20zOS.md)
   * [How to compare two data sets interactively?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20compare%20two%20data%20sets%20interactively/README.MD)
   * [How to use 3270 emulators with larger screensize?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20use%203270%20emulators%20with%20larger%20screensize/README.MD)
+* **zOS Subsystem Operating**
+  * [DB2 commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/DB2/DB2%20commands.md)
+  * [DB2 operating scenarios](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/DB2/DB2%20operating%20scenarios.md)
+  * [CICS operating](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/CICS%20operating.md)
+  * [IMS commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/IMS%20commands.md)
 * [z/OS network commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/zOS%20network%20commands.md)
 * [JES commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/JES%20commands.md)
 * [SDSF commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/SDSF%20commands.md)
 * [WLM (COMING SOON, STAY TUNED)]()
-
-# zOS Subsystem Operating
-
-**This repository contains various commands, templates, scenarios for working with z/OS Subsystem utilities and tools**
-
-**Repository content:**
-* DB2
-  * [DB2 commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/DB2/DB2%20commands.md)
-  * [DB2 operating scenarios](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/DB2/DB2%20operating%20scenarios.md)
-* CICS
-  * [CICS operating](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/CICS%20operating.md)
-* IMS
-  * [IMS commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/IMS%20commands.md)
