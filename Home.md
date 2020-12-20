@@ -10,7 +10,7 @@ Through GitHub Issues, we want to add a forum component where we and everyone ca
 
 ### [**Contact us or ask a question!**](https://ibagroupit.com/contact-us/)
 
-### Navigation
+### Navigation:
 To navigate through the repository and search for information, you can use the sidebar (always docked on the right side of the page) with sections and wiki pages, or through the github repository itself with the classic hierarchy of directories and files. Also at the bottom of this page there is a list of content and related links.
 
 ### Repository content:
