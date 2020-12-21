@@ -15,7 +15,7 @@ To navigate through the repository and search for information, you can use the s
 
 ## Repository content:
 ### Mainframe automation solutions and best practices (IN PROGRESS)
-  * [Jenkins plug-in solution (IBM zOS Connector) for running JCL jobs and manage SCLM on mainframes](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Jenkins-plug-in-solution-(IBM-zOS-Connector)-for-running-JCL-jobs-and-manage-SCLM-on-mainframes)
+  * [Jenkins plug-in solution (IBM z/OS Connector) for running JCL jobs and manage SCLM on mainframes](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Jenkins-plug-in-solution-(IBM-zOS-Connector)-for-running-JCL-jobs-and-manage-SCLM-on-mainframes)
   * [SCLM to Rocket Git migration | automated scenario (COMING SOON, STAY TUNED)]()
 ### zOS DevOps scripts
   * [Shell script for running JCL jobs on the mainframe via ftp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Shell-script-for-running-JCL-jobs-on-the-mainframe-via-ftp)
@@ -65,7 +65,7 @@ To navigate through the repository and search for information, you can use the s
   * [XMIT (IN PROGRESS)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/XMIT%20(COMING%20SOON%2C%20STAY%20TUNED))
     * [How to fix non working XMIT (enable NJE connection between two systems)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/XMIT%20(COMING%20SOON%2C%20STAY%20TUNED)/How%20to%20fix%20non%20working%20XMIT%20(enable%20NJE%20connection%20between%20two%20systems).md)
     * [XMIT commands (COMING SOON, STAY TUNED)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/XMIT%20(COMING%20SOON%2C%20STAY%20TUNED)/XMIT%20commands.md)
-* [System operating scenarios](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating)
+### System operating scenarios
   * [Migrate one or more data sets to migration volumes](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/System%20operating%20scenarios/Migrate%20one%20or%20more%20data%20sets%20to%20migration%20volumes.md)
   * [How to include library to current LOGON session](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20include%20library%20to%20current%20LOGON%20session.md)
   * [How to make IBM Java work for TEP file "tep.jnlp"](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20make%20IBM%20Java%20work%20for%20TEP%20file%20_tep.jnlp_.md)
