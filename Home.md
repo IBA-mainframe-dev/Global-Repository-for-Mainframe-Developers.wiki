@@ -83,12 +83,17 @@ To navigate through the repository and search for information, you can use the s
 * [SDSF commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/SDSF%20commands.md)
 * [WLM (COMING SOON, STAY TUNED)]()
 
+| Mainframe automation solutions and best practices (IN PROGRESS)  |
+| :------------- |
+| [Jenkins plug-in solution (IBM zOS Connector) for running JCL jobs and manage SCLM on mainframes](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Jenkins-plug-in-solution-(IBM-zOS-Connector)-for-running-JCL-jobs-and-manage-SCLM-on-mainframes)  |
+| [SCLM to Rocket Git migration | automated scenario (COMING SOON, STAY TUNED)]()  |
+
 | RACF  |
-| ------------- |
+| :------------- |
 | [RACF commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/RACF/RACF%20commands.md)  |
 | [RACF scenarios](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/RACF-scenarios)  |
 
 | ISPF |
-| ------------- |
+| :------------- |
 | [ISPF commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/ISPF-commands)  |
 | [ISPF work scenarios](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/ISPF-work-scenarios)  |
