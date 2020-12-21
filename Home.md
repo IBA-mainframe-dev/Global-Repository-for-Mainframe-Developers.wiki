@@ -14,13 +14,13 @@ Through GitHub Issues, we want to add a forum component where we and everyone ca
 To navigate through the repository and search for information, you can use the sidebar (always docked on the right side of the page) with sections and wiki pages, or through the github repository itself with the classic hierarchy of directories and files. Also at the bottom of this page there is a list of content and related links.
 
 ### Repository content:
-* [Mainframe automation solutions and best practices (IN PROGRESS)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Mainframe%20automation%20solutions%20and%20best%20practices)
+**Mainframe automation solutions and best practices (IN PROGRESS)**
   * [Jenkins plug-in solution (IBM zOS Connector) for running JCL jobs and manage SCLM on mainframes](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Jenkins-plug-in-solution-(IBM-zOS-Connector)-for-running-JCL-jobs-and-manage-SCLM-on-mainframes)
   * [SCLM to Rocket Git migration | automated scenario (COMING SOON, STAY TUNED)]()
-* [zOS DevOps scripts](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/zOS%20DevOps%20Scripts)
+**zOS DevOps scripts**
   * [Shell script for running JCL jobs on the mainframe via ftp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Shell-script-for-running-JCL-jobs-on-the-mainframe-via-ftp)
   * [Shell script for datasets transfering from UNIX to the mainframe via ftp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Shell-script-for-datasets-transfering-from-UNIX-to-the-mainframe-via-ftp)
-* [SMP/E](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/SMPe/README.md)
+**SMP/E**
   * [Automated build PTF via JCL + REXX template](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Automated-build-PTF-via-JCL---REXX-template)
   * [JCL job for loading PTF information into global zone and SMPe datasets](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-loading-PTF-information-into-global-zone-and-SMPe-datasets)
   * [JCL job for installing PTF in the SMPe target libraries](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-installing-PTF-in-the-SMPe-target-libraries)
