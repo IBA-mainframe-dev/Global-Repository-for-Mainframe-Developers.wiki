@@ -62,9 +62,6 @@ To navigate through the repository and search for information, you can use the s
     * [Delete a User Catalog](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20work%20with%20a%20Catalog.md#delete-a-user-catalog)
   * [Sample solution for transferring datasets from one system to another using XMIT and ADRDSSU](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/Sample%20solution%20for%20transferring%20datasets%20from%20one%20system%20to%20another%20using%20XMIT%20and%20ADRDSSU)
   * [JCL job template for evenly dividing the dataset into parts](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/JCL%20job%20template%20for%20evenly%20dividing%20the%20dataset%20into%20parts)
-  * [XMIT (IN PROGRESS)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/XMIT%20(COMING%20SOON%2C%20STAY%20TUNED))
-    * [How to fix non working XMIT (enable NJE connection between two systems)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/XMIT%20(COMING%20SOON%2C%20STAY%20TUNED)/How%20to%20fix%20non%20working%20XMIT%20(enable%20NJE%20connection%20between%20two%20systems).md)
-    * [XMIT commands (COMING SOON, STAY TUNED)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/XMIT%20(COMING%20SOON%2C%20STAY%20TUNED)/XMIT%20commands.md)
 ### System operating scenarios
   * [Migrate one or more data sets to migration volumes](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/System%20operating%20scenarios/Migrate%20one%20or%20more%20data%20sets%20to%20migration%20volumes.md)
   * [How to include library to current LOGON session](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20include%20library%20to%20current%20LOGON%20session.md)
@@ -77,6 +74,9 @@ To navigate through the repository and search for information, you can use the s
 * [z/OS network commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/zOS%20network%20commands.md)
 * [JES commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/JES%20commands.md)
 * [SDSF commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/SDSF%20commands.md)
+* [XMIT (IN PROGRESS)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/XMIT%20(COMING%20SOON%2C%20STAY%20TUNED))
+  * [How to fix non working XMIT (enable NJE connection between two systems)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/XMIT%20(COMING%20SOON%2C%20STAY%20TUNED)/How%20to%20fix%20non%20working%20XMIT%20(enable%20NJE%20connection%20between%20two%20systems).md)
+  * [XMIT commands (COMING SOON, STAY TUNED)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/XMIT%20(COMING%20SOON%2C%20STAY%20TUNED)/XMIT%20commands.md)
 * [WLM (COMING SOON, STAY TUNED)]()
 ### z/OS Subsystem operating
 * [DB2 commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/DB2/DB2%20commands.md)
