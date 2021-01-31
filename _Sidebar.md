@@ -13,7 +13,7 @@
 
 **Mainframe automation solutions and best practices**
 * [Jenkins plug in solution for running JCL jobs](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Jenkins-plug-in-solution-for-running-JCL-jobs)
-* [SCLM to Rocket Git migration automated scenario (COMING SOON, STAY TUNED)]()
+* [SCLM to z/OS Git migration automated scenario (COMING SOON, STAY TUNED)]()
 
 **RACF**
 * [RACF commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/RACF/RACF%20commands.md)
