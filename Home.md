@@ -16,7 +16,7 @@ To navigate through the repository and search for information, you can use the s
 ## Repository content:
 ### Mainframe automation solutions and best practices (IN PROGRESS)
   * [Jenkins plug-in solution (IBM z/OS Connector) for running JCL jobs and manage SCLM on mainframes](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Jenkins-plug-in-solution-(IBM-zOS-Connector)-for-running-JCL-jobs-and-manage-SCLM-on-mainframes)
-  * [SCLM to Rocket Git migration | automated scenario (COMING SOON, STAY TUNED)]()
+  * [SCLM to z/OS Git migration | automated scenario (COMING SOON, STAY TUNED)]()
 ### zOS DevOps scripts
   * [Shell script for running JCL jobs on the mainframe via ftp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Shell-script-for-running-JCL-jobs-on-the-mainframe-via-ftp)
   * [Shell script for datasets transfering from UNIX to the mainframe via ftp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Shell-script-for-datasets-transfering-from-UNIX-to-the-mainframe-via-ftp)
