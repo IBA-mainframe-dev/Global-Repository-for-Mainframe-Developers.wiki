@@ -1,4 +1,5 @@
 ## [GRMD Wiki Home page](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki)
+### [Use cases](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Use-cases)
 ### [How to join community and contribute?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-join-community-and-contribute%3F)
 
 ## z/OS System operating
