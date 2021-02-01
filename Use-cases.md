@@ -1,6 +1,6 @@
 # Use cases
 
-<img align="right" width="280" height="240" src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/images/download-repo.png">
+<img align="right" width="260" height="220" src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/images/download-repo.png">
 
 Depending on your goals, there may be the following use cases:
 
@@ -8,11 +8,12 @@ Depending on your goals, there may be the following use cases:
 
 By downloading the repository to your computer, you can locally use the repository, add and modify the necessary files.
 
-<img align="right" width="300" src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/images/fork.png" alt="fork this repository" />
-
 ## Fork the repository
 
+<img align="right" width="300" src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/images/fork.png" alt="fork this repository" />
+
 You can fork the repository. This makes it possible to add and modify the required files. You can also prepare material and make a pull request to the main repository.
+
 
 ## Fork to your private repository
 
