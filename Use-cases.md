@@ -1,6 +1,6 @@
 # Use cases
 
-<img align="right" width="340" height="300" src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/images/download-repo.png">
+<img align="right" width="280" height="240" src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/images/download-repo.png">
 
 Depending on your goals, there may be the following use cases:
 
