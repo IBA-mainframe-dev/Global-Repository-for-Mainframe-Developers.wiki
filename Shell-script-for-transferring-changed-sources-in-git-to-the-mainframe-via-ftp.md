@@ -4,7 +4,7 @@
 
 [**Link to shell script sources**](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/zOS%20DevOps%20Scripts/Shell%20script%20for%20transferring%20changed%20sources%20in%20git%20to%20the%20mainframe%20via%20ftp/%20sendChangedSrc.sh)
 
-** Script configuration before execution **
+* Script configuration before execution *
 1. Prepare configuration file `vardefs` by replacing the following values:
 * `HOST=#Mainframe IP-address here#`
 * `USERID=#MF User#`
