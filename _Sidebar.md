@@ -12,6 +12,7 @@
 * [JCL job for rejecting PTF to clean up the global zone](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-rejecting-PTF-to-clean-up-the-global-zone)
 * [JCL job for restoring PTF to clean up the target zone](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-restoring-PTF-to-clean-up-the-target-zone)
 * [JCL job for creating SMPe zones environment and user datasets](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-creating-SMPe-zones-environment-and-user-datasets)
+* [JCL job for customizing SMPe distribution zone environment](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-customizing-SMPe-distribution-zone-environment)
 
 **Mainframe automation solutions and best practices**
 * [Jenkins plug in solution for running JCL jobs](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Jenkins-plug-in-solution-for-running-JCL-jobs)
