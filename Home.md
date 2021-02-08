@@ -20,6 +20,9 @@ To navigate through the repository and search for information, you can use the s
 ### zOS DevOps scripts
   * [Shell script for running JCL jobs on the mainframe via ftp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Shell-script-for-running-JCL-jobs-on-the-mainframe-via-ftp)
   * [Shell script for datasets transfering from UNIX to the mainframe via ftp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Shell-script-for-datasets-transfering-from-UNIX-to-the-mainframe-via-ftp)
+### REXX scripts
+  * [REXX script for changing parameters values in config file](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/REXX-script-for-changing-parameters-values-in-config-file)
+  * [REXX script for replacing substring in some members of dataset](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/REXX-script-for-replacing-substring-in-some-members-of-dataset)
 ### SMP/E 
   * [Automated build PTF via JCL + REXX template (IN PROGRESS)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Automated-build-PTF-via-JCL---REXX-template)
   * [JCL job for loading PTF information into global zone and SMPe datasets](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-loading-PTF-information-into-global-zone-and-SMPe-datasets)
