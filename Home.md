@@ -88,5 +88,5 @@ To navigate through the repository and search for information, you can use the s
 * [IMS commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/IMS%20commands.md)
 * [TSO commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/TSO%20commands.md)
 
-[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FIBA-mainframe-dev%2FGlobal-Repository-for-Mainframe-Developers%2Fblob%2Fmaster%2FzOS%2520System%2520operating%2FRACF%2FRACF%2520commands.md&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)
+[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FIBA-mainframe-dev%2FGlobal-Repository-for-Mainframe-Developers%2Fwiki&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)
 
