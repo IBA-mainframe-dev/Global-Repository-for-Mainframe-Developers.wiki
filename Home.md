@@ -87,3 +87,5 @@ To navigate through the repository and search for information, you can use the s
 * [CICS operating (COMING SOON, STAY TUNED)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/CICS%20operating.md)
 * [IMS commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/IMS%20commands.md)
 * [TSO commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/TSO%20commands.md)
+
+[![HitCount](http://hits.dwyl.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers.svg)](http://hits.dwyl.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers)
