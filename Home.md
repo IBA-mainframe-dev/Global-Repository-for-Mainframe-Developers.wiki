@@ -4,14 +4,20 @@
 
 This hierarchy of repositories serves to help mainframe developers in their daily work and contains various source codes, examples of commands and utilities with accompanying readme files.
 
-**You can also ask your questions through** [**GitHub Issues page!**](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/issues)
+**You can also ask your questions through** [**GitHub Issues page**](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/issues) or [**GitHub Discussions page**](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/discussions).
 
-Through GitHub Issues, we want to add a forum component where we and everyone can answer your questions, add comments, help with solving problems and speak up.
+Through GitHub Issues and Discussions, we want to add a forum component where we and everyone can answer your questions, add comments, help with solving problems and speak up.
 
-### [**Contact us or ask a question!**](https://ibagroupit.com/contact-us/)
+### **If you have questions, suggestions or just want to contact us!**
+* Our e-mail for direct communication: grmd@ibagroup.eu 
+* IBA Group "Contact Us" form(https://ibagroupit.com/contact-us/)
 
 ## Navigation:
 To navigate through the repository and search for information, you can use the sidebar (always docked on the right side of the page) with sections and wiki pages, or through the github repository itself with the classic hierarchy of directories and files. Also at the bottom of this page there is a list of content and related links.
+
+## License
+
+GRMD repository is licensed under the Apache License, Version 2.0. See [LICENSE](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/LICENSE) for the full license text.
 
 ## Repository content:
 ### Mainframe automation solutions and best practices (IN PROGRESS)
