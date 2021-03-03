@@ -22,10 +22,12 @@ GRMD repository is licensed under the Apache License, Version 2.0. See [LICENSE]
 ## Repository content:
 ### Mainframe automation solutions and best practices (IN PROGRESS)
   * [Jenkins plug-in solution (IBM z/OS Connector) for running JCL jobs and manage SCLM on mainframes](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Jenkins-plug-in-solution-(IBM-zOS-Connector)-for-running-JCL-jobs-and-manage-SCLM-on-mainframes)
+  * [Azure DevOps with MF (IN PROGRESS)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Mainframe%20automation%20solutions%20and%20best%20practices/Azure%20DevOps%20with%20MF/Our%20experience%20of%20integrating%20Azure%20DevOps%20with%20the%20mainframe.md)
   * [SCLM to z/OS Git migration | automated scenario (COMING SOON, STAY TUNED)]()
 ### zOS DevOps scripts
   * [Shell script for running JCL jobs on the mainframe via ftp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Shell-script-for-running-JCL-jobs-on-the-mainframe-via-ftp)
   * [Shell script for datasets transfering from UNIX to the mainframe via ftp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Shell-script-for-datasets-transfering-from-UNIX-to-the-mainframe-via-ftp)
+  * [Shell script for transferring changed sources in git to the mainframe via ftp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/zOS%20DevOps%20Scripts/Shell%20script%20for%20transferring%20changed%20sources%20in%20git%20to%20the%20mainframe%20via%20ftp)
 ### REXX scripts
   * [REXX script for changing parameters values in config file](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/REXX-script-for-changing-parameters-values-in-config-file)
   * [REXX script for replacing substring in some members of dataset](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/REXX-script-for-replacing-substring-in-some-members-of-dataset)
@@ -36,6 +38,8 @@ GRMD repository is licensed under the Apache License, Version 2.0. See [LICENSE]
   * [JCL job for installing PTF in the SMPe distribution libraries](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-installing-PTF-in-the-SMPe-distribution-libraries)
   * [JCL job for rejecting PTF to clean up the global zone](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-rejecting-PTF-to-clean-up-the-global-zone)
   * [JCL job for restoring PTF to clean up the target zone](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-restoring-PTF-to-clean-up-the-target-zone)
+  * [How to check if the APAR was installed?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/SMPe/How%20to%20check%20if%20the%20APAR%20was%20installed)
+  * [What should you do if RECEIVE ends with RC=12?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/SMPe/What%20should%20you%20do%20if%20RECEIVE%20ends%20with%20RC%3D12)
 ### HSM
   * [HSM dataset level commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/HSM-dataset-level-commands)
   * [HSM system commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/HSM-system-commands)
@@ -46,6 +50,7 @@ GRMD repository is licensed under the Apache License, Version 2.0. See [LICENSE]
 ### ISPF
   * [ISPF commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/ISPF-commands)
   * [ISPF work scenarios](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/ISPF-work-scenarios)
+  * [ISPF personalization tips](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/ISPF%20personalization%20tips.md)
 ### Batch jobs (JCLs)
   * [How to create a Data Set or a Data Set member?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20create%20a%20Data%20Set%20or%20a%20Data%20Set%20member)
     * [Create a new member in a Data Set](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20create%20a%20Data%20Set%20or%20a%20Data%20Set%20member/Create%20a%20new%20member%20in%20a%20Data%20Set.md)
@@ -79,6 +84,8 @@ GRMD repository is licensed under the Apache License, Version 2.0. See [LICENSE]
   * [How to convert hexadecimal date to a readable date on z/OS?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20convert%20hexadecimal%20date%20to%20a%20readable%20date%20on%20zOS.md)
   * [How to compare two data sets interactively?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20compare%20two%20data%20sets%20interactively/README.MD)
   * [How to use 3270 emulators with larger screensize?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20use%203270%20emulators%20with%20larger%20screensize/README.MD)
+  * [How to do some changes in each member of PDS?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20do%20some%20changes%20in%20each%20member%20of%20PDS)
+  * [How to copy RTE to other LPAR?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20copy%20RTE%20to%20other%20LPAR)
 ### z/OS System operating
 * [z/OS network commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/zOS%20network%20commands.md)
 * [JES commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/JES%20commands.md)
@@ -87,12 +94,17 @@ GRMD repository is licensed under the Apache License, Version 2.0. See [LICENSE]
   * [How to fix non working XMIT (enable NJE connection between two systems)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/XMIT%20(COMING%20SOON%2C%20STAY%20TUNED)/How%20to%20fix%20non%20working%20XMIT%20(enable%20NJE%20connection%20between%20two%20systems).md)
   * [XMIT commands (COMING SOON, STAY TUNED)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/XMIT%20(COMING%20SOON%2C%20STAY%20TUNED)/XMIT%20commands.md)
 * [WLM (COMING SOON, STAY TUNED)]()
+* [IPL and maintenance](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/IPL%20and%20maintenance.md)
 ### z/OS Subsystem operating
 * [DB2 commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/DB2/DB2%20commands.md)
 * [DB2 operating scenarios](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/DB2/DB2%20operating%20scenarios.md)
 * [CICS operating (COMING SOON, STAY TUNED)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/CICS%20operating.md)
 * [IMS commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/IMS%20commands.md)
 * [TSO commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/TSO%20commands.md)
+* [Omegamon for Storage](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Omegamon%20for%20Storage)
+  * [How to create user in TEP?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Omegamon%20for%20Storage/How%20to%20create%20user%20in%20TEP)
+  * [How to send email using jcl and TEP?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Omegamon%20for%20Storage/How%20to%20send%20email%20using%20jcl%20and%20TEP)
+  * [Modify data sets from TEP](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Omegamon%20for%20Storage/Modify%20data%20sets%20from%20TEP)
 
 [![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FIBA-mainframe-dev%2FGlobal-Repository-for-Mainframe-Developers%2Fwiki&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)
 
