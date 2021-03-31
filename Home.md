@@ -90,9 +90,9 @@ GRMD repository is licensed under the Apache License, Version 2.0. See [LICENSE]
 * [z/OS network commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/zOS%20network%20commands.md)
 * [JES commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/JES%20commands.md)
 * [SDSF commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/SDSF%20commands.md)
-* [XMIT (IN PROGRESS)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/XMIT%20(COMING%20SOON%2C%20STAY%20TUNED))
-  * [How to fix non working XMIT (enable NJE connection between two systems)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/XMIT%20(COMING%20SOON%2C%20STAY%20TUNED)/How%20to%20fix%20non%20working%20XMIT%20(enable%20NJE%20connection%20between%20two%20systems).md)
-  * [XMIT commands (COMING SOON, STAY TUNED)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/XMIT%20(COMING%20SOON%2C%20STAY%20TUNED)/XMIT%20commands.md)
+* [XMIT](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/XMIT)
+  * [How to fix non working XMIT (enable NJE connection between two systems)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/XMIT/How%20to%20fix%20non%20working%20XMIT%20(enable%20NJE%20connection%20between%20two%20systems).md)
+  * [XMIT commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/XMIT/XMIT%20commands.md)
 * [WLM (COMING SOON, STAY TUNED)]()
 * [IPL and maintenance](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/IPL%20and%20maintenance.md)
 ### z/OS Subsystem operating
