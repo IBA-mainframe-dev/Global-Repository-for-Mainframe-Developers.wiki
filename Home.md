@@ -52,7 +52,6 @@ GRMD repository is licensed under the Apache License, Version 2.0. See [LICENSE]
   * [ISPF work scenarios](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/ISPF-work-scenarios)
   * [ISPF personalization tips](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/ISPF%20personalization%20tips.md)
 ### Batch jobs (JCLs)
-  * [Replacing archaic JCL](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/archaic-jcl.md)
   * [How to automate checking for normal completion of a job (counting the number of lines)?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20automate%20checking%20for%20normal%20completion%20of%20a%20job.md)
   * [How to create a Data Set or a Data Set member?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20create%20a%20Data%20Set%20or%20a%20Data%20Set%20member)
     * [Create a new member in a Data Set](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20create%20a%20Data%20Set%20or%20a%20Data%20Set%20member/Create%20a%20new%20member%20in%20a%20Data%20Set.md)
@@ -76,6 +75,7 @@ GRMD repository is licensed under the Apache License, Version 2.0. See [LICENSE]
     * [Connect a User Catalog](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20work%20with%20a%20Catalog.md#connect-a-user-catalog)
     * [Disconnect a User Catalog](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20work%20with%20a%20Catalog.md#disconnect-a-user-catalog)
     * [Delete a User Catalog](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20work%20with%20a%20Catalog.md#delete-a-user-catalog)
+  * [Replacing archaic JCL](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/archaic-jcl.md)
   * [Sample solution for transferring datasets from one system to another using XMIT and ADRDSSU](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/Sample%20solution%20for%20transferring%20datasets%20using%20XMIT%20and%20ADRDSSU)
   * [JCL job template for evenly dividing the dataset into parts](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/JCL%20job%20template%20for%20evenly%20dividing%20the%20dataset%20into%20parts)
 ### System operating scenarios
