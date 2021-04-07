@@ -1,6 +1,6 @@
 # Zigi
 
-** About**
+**About**
 
 Zigi is a freeware ISPF front-end tool for z/OS Git client. 
 Written in REXX, provides user-friendly ISPF interface and transparent usage of native z/OS filesystem 
