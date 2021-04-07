@@ -19,6 +19,7 @@
 **Mainframe automation solutions and best practices**
 * [Jenkins plug in solution for running JCL jobs](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Jenkins-plug-in-solution-for-running-JCL-jobs)
 * [SCLM to z/OS Git migration automated scenario (COMING SOON, STAY TUNED)]()
+* [Zigi](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Zigi)
 
 **z/OS DevOps scripts**
 * [Shell script for datasets transfering from UNIX to the mainframe via ftp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Shell-script-for-datasets-transfering-from-UNIX-to-the-mainframe-via-ftp)
