@@ -28,12 +28,12 @@ GRMD repository is licensed under the Apache License, Version 2.0. See [LICENSE]
 ### zOS DevOps scripts
   * [Shell script for running JCL jobs on the mainframe via ftp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Shell-script-for-running-JCL-jobs-on-the-mainframe-via-ftp)
   * [Shell script for datasets transfering from UNIX to the mainframe via ftp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Shell-script-for-datasets-transfering-from-UNIX-to-the-mainframe-via-ftp)
-  * [Shell script for transferring changed sources in git to the mainframe via ftp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/zOS%20DevOps%20Scripts/Shell%20script%20for%20transferring%20changed%20sources%20in%20git%20to%20the%20mainframe%20via%20ftp)
+  * [Shell script for transferring changed sources in git to the mainframe via ftp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Shell-script-for-transferring-changed-sources-in-git-to-the-mainframe-via-ftp)
 ### REXX scripts
   * [REXX script for changing parameters values in config file](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/REXX-script-for-changing-parameters-values-in-config-file)
   * [REXX script for replacing substring in some members of dataset](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/REXX-script-for-replacing-substring-in-some-members-of-dataset)
 ### SMP/E
-  * [How to check if the APAR was installed?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/SMPe/How%20to%20check%20if%20the%20APAR%20was%20installed)
+  * [How to check if the APAR was installed?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-check-if-the-APAR-was-installed%3F)
   * [Automated build PTF via JCL + REXX template (IN PROGRESS)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Automated-build-PTF-via-JCL---REXX-template)
   * [JCL job for creating SMPe zones environment and user datasets](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-creating-SMPe-zones-environment-and-user-datasets)
   * [JCL job for customizing SMPe distribution zone environment](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-customizing-SMPe-distribution-zone-environment)
@@ -44,18 +44,18 @@ GRMD repository is licensed under the Apache License, Version 2.0. See [LICENSE]
   * [JCL job for installing PTF in the SMPe distribution libraries](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-installing-PTF-in-the-SMPe-distribution-libraries)
   * [JCL job for rejecting PTF to clean up the global zone](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-rejecting-PTF-to-clean-up-the-global-zone)
   * [JCL job for restoring PTF to clean up the target zone](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-restoring-PTF-to-clean-up-the-target-zone)
-  * [What should you do if RECEIVE ends with RC=12?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/SMPe/What%20should%20you%20do%20if%20RECEIVE%20ends%20with%20RC%3D12)
+  * [What should you do if RECEIVE ends with RC=12?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/What-should-you-do-if-RECEIVE-ends-with-RC=12%3F)
 ### HSM
   * [HSM dataset level commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/HSM-dataset-level-commands)
   * [HSM system commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/HSM-system-commands)
   * [Restore datasets anywhere where HSM is working](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Restore-datasets-anywhere-where-HSM-is-working)
 ### RACF
-  * [RACF commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/RACF/RACF%20commands.md)
+  * [RACF commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/RACF-commands)
   * [RACF scenarios](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/RACF-scenarios)
 ### ISPF
   * [ISPF commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/ISPF-commands)
   * [ISPF work scenarios](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/ISPF-work-scenarios)
-  * [ISPF personalization tips](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/ISPF%20personalization%20tips.md)
+  * [ISPF personalization tips](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/ISPF-personalization-tips)
 ### Batch jobs (JCLs)
   * [How to automate checking for normal completion of a job (counting the number of lines)?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20automate%20checking%20for%20normal%20completion%20of%20a%20job.md)
   * [How to create a Data Set or a Data Set member?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20create%20a%20Data%20Set%20or%20a%20Data%20Set%20member)
