@@ -2,22 +2,25 @@
 
 ![](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/images/GRMD_main_logo.jpg)
 
-This hierarchy of repositories serves to help mainframe developers in their daily work and contains various source codes, examples of commands and utilities with accompanying readme files.
+**Global Repository for Mainframe Developers (GRMD)** is a hierarchy of repositories designed to help mainframe developers in their daily work. GRMD contains source codes, commands, and utilities with accompanying readme files.
 
-**You can also ask your questions through** [**GitHub Issues page**](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/issues) or [**GitHub Discussions page**](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/discussions).
+[**GitHub Issues**](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/issues) and [**GitHub Discussions**](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/discussions)
 
-Through GitHub Issues and Discussions, we want to add a forum component where we and everyone can answer your questions, add comments, help with solving problems and speak up.
+GitHub Issues and GitHub Discussions is a forum place where can ask questions, receive answers, add comments, get help, and speak up.
 
-### **If you have questions, suggestions or just want to contact us!**
-* Our e-mail for direct communication: grmd@ibagroup.eu 
-* IBA Group "Contact Us" form(https://ibagroupit.com/contact-us/)
+### **Contact us if you have questions, suggestions or just want to contact us!**
+* Email for direct communication: grmd@ibagroup.eu 
+* Contact Us form: https://ibagroupit.com/contact-us/
 
 ## Navigation:
-To navigate through the repository and search for information, you can use the sidebar (always docked on the right side of the page) with sections and wiki pages, or through the github repository itself with the classic hierarchy of directories and files. Also at the bottom of this page there is a list of content and related links.
+
+To navigate through the repository, use the sidebar with sections and wiki pages on the right side of the page.
+Alternatively, navigate through the GitHub repository with classic hierarchy of directories and files.
+There is also a list of content and related links at the bottom of this page.
 
 ## License
 
-GRMD repository is licensed under the Apache License, Version 2.0. See [LICENSE](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/LICENSE) for the full license text.
+GRMD repository is licensed under the Apache License, Version 2.0. Click [LICENSE](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/LICENSE) for the full license text.
 
 ## Repository content:
 ### Mainframe automation solutions and best practices (IN PROGRESS)
@@ -26,29 +29,29 @@ GRMD repository is licensed under the Apache License, Version 2.0. See [LICENSE]
   * [SCLM to z/OS Git migration | automated scenario (COMING SOON, STAY TUNED)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Mainframe%20automation%20solutions%20and%20best%20practices/SCLM%20to%20Git%20for%20zOS%20migration%20(COMING%20SOON%2C%20STAY%20TUNED))
   * [Zigi](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Zigi)
 ### zOS DevOps scripts
-  * [Shell script for running JCL jobs on the mainframe via ftp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Shell-script-for-running-JCL-jobs-on-the-mainframe-via-ftp)
-  * [Shell script for datasets transfering from UNIX to the mainframe via ftp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Shell-script-for-datasets-transfering-from-UNIX-to-the-mainframe-via-ftp)
-  * [Shell script for transferring changed sources in git to the mainframe via ftp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Shell-script-for-transferring-changed-sources-in-git-to-the-mainframe-via-ftp)
+  * [Shell script to run JCL jobs on the mainframe via ftp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Shell-script-for-running-JCL-jobs-on-the-mainframe-via-ftp)
+  * [Shell script for datasets to transfer from UNIX to the mainframe via ftp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Shell-script-for-datasets-transfering-from-UNIX-to-the-mainframe-via-ftp)
+  * [Shell script to transfer changed sources in git to the mainframe via ftp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Shell-script-for-transferring-changed-sources-in-git-to-the-mainframe-via-ftp)
 ### REXX scripts
-  * [REXX script for changing parameters values in config file](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/REXX-script-for-changing-parameters-values-in-config-file)
-  * [REXX script for replacing substring in some members of dataset](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/REXX-script-for-replacing-substring-in-some-members-of-dataset)
+  * [REXX script to change parameters values in a config file](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/REXX-script-for-changing-parameters-values-in-config-file)
+  * [REXX script to replace substring in some members of the dataset](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/REXX-script-for-replacing-substring-in-some-members-of-dataset)
 ### SMP/E
-  * [How to check if the APAR was installed?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-check-if-the-APAR-was-installed%3F)
+  * [How do I check if the APAR installation?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-check-if-the-APAR-was-installed%3F)
   * [Automated build PTF via JCL + REXX template (IN PROGRESS)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Automated-build-PTF-via-JCL---REXX-template)
-  * [JCL job for creating SMPe zones environment and user datasets](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-creating-SMPe-zones-environment-and-user-datasets)
-  * [JCL job for customizing SMPe distribution zone environment](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-customizing-SMPe-distribution-zone-environment)
-  * [JCL job for customizing SMPe global zone environment](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-customizing-SMPe-global-zone-environment)
-  * [JCL job for customizing SMPe target zone environment](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-customizing-SMPe-target-zone-environment)
-  * [JCL job for loading PTF information into global zone and SMPe datasets](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-loading-PTF-information-into-global-zone-and-SMPe-datasets)
-  * [JCL job for installing PTF in the SMPe target libraries](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-installing-PTF-in-the-SMPe-target-libraries)
-  * [JCL job for installing PTF in the SMPe distribution libraries](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-installing-PTF-in-the-SMPe-distribution-libraries)
+  * [JCL job to create SMP/e zones environment and user datasets](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-creating-SMPe-zones-environment-and-user-datasets)
+  * [JCL job to customize SMP/e distribution zone environment](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-customizing-SMPe-distribution-zone-environment)
+  * [JCL job to customize SMP/e global zone environment](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-customizing-SMPe-global-zone-environment)
+  * [JCL job to customize SMP/e target zone environment](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-customizing-SMPe-target-zone-environment)
+  * [JCL job to load PTF information into global zone and SMP/e datasets](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-loading-PTF-information-into-global-zone-and-SMPe-datasets)
+  * [JCL job to install PTF in the SMP/e target libraries](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-installing-PTF-in-the-SMPe-target-libraries)
+  * [JCL job to install PTF in the SMP/e distribution libraries](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-installing-PTF-in-the-SMPe-distribution-libraries)
   * [JCL job for rejecting PTF to clean up the global zone](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-rejecting-PTF-to-clean-up-the-global-zone)
   * [JCL job for restoring PTF to clean up the target zone](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-restoring-PTF-to-clean-up-the-target-zone)
-  * [What should you do if RECEIVE ends with RC=12?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/What-should-you-do-if-RECEIVE-ends-with-RC=12%3F)
+  * [What should I do if RECEIVE ends with RC=12?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/What-should-you-do-if-RECEIVE-ends-with-RC=12%3F)
 ### HSM
-  * [HSM dataset level commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/HSM-dataset-level-commands)
+  * [HSM dataset_level commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/HSM-dataset-level-commands)
   * [HSM system commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/HSM-system-commands)
-  * [Restore datasets anywhere where HSM is working](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Restore-datasets-anywhere-where-HSM-is-working)
+  * [How do I restore datasets anywhere where HSM is working?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Restore-datasets-anywhere-where-HSM-is-working)
 ### RACF
   * [RACF commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/RACF-commands)
   * [RACF scenarios](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/RACF-scenarios)
@@ -58,27 +61,27 @@ GRMD repository is licensed under the Apache License, Version 2.0. See [LICENSE]
   * [ISPF personalization tips](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/ISPF-personalization-tips)
 ### Batch jobs (JCLs)
   * [How to automate checking for normal completion of a job (counting the number of lines)?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20automate%20checking%20for%20normal%20completion%20of%20a%20job.md)
-  * [How to create a Data Set or a Data Set member?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20create%20a%20Data%20Set%20or%20a%20Data%20Set%20member)
+  * [How do I create a Data Set or a Data Set member?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20create%20a%20Data%20Set%20or%20a%20Data%20Set%20member)
     * [Create a new member in a Data Set](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20create%20a%20Data%20Set%20or%20a%20Data%20Set%20member/Create%20a%20new%20member%20in%20a%20Data%20Set.md)
     * [Create a Partitioned Data Set](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20create%20a%20Data%20Set%20or%20a%20Data%20Set%20member/Create%20a%20Partitioned%20Data%20Set.md)
-    * [Create an Extented Partitioned Data Set](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20create%20a%20Data%20Set%20or%20a%20Data%20Set%20member/Create%20an%20Extented%20Partitioned%20Data%20Set.md)
+    * [Create an Extended Partitioned Data Set](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20create%20a%20Data%20Set%20or%20a%20Data%20Set%20member/Create%20an%20Extented%20Partitioned%20Data%20Set.md)
     * [Create a Physical Sequential Large (PS-L) Data Set](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20create%20a%20Data%20Set%20or%20a%20Data%20Set%20member/Create%20a%20Physical%20Sequential%20Large%20(PS-L)%20Data%20Set.md)
     * [Create a Sequential Data Set](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20create%20a%20Data%20Set%20or%20a%20Data%20Set%20member/Create%20a%20Sequential%20Data%20Set%20in%20batch.md)
     * [Create a VSAM Data set](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20create%20a%20Data%20Set%20or%20a%20Data%20Set%20member/Create%20a%20VSAM%20Data%20set.md)
-  * [How to copy a Data Set or a Data Set member?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20copy%20a%20Data%20Set%20or%20a%20Data%20Set%20member)
-    * [Copy a PDS member to new Sequential Data Set and vice versa](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20copy%20a%20Data%20Set%20or%20a%20Data%20Set%20member/Copy%20a%20PDS%20member%20to%20new%20Sequential%20Data%20Set%20and%20vice%20versa.md)
+  * [How do I copy a Data Set or a Data Set member?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20copy%20a%20Data%20Set%20or%20a%20Data%20Set%20member)
+    * [Copy a PDS member to the new Sequential Data Set and vice versa](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20copy%20a%20Data%20Set%20or%20a%20Data%20Set%20member/Copy%20a%20PDS%20member%20to%20new%20Sequential%20Data%20Set%20and%20vice%20versa.md)
     * [Copy a Partitioned Data Set PDS](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20copy%20a%20Data%20Set%20or%20a%20Data%20Set%20member/Copy%20a%20Partitioned%20Data%20Set%20PDS.md)
     * [Copy selected members from partitioned data set PDS](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20copy%20a%20Data%20Set%20or%20a%20Data%20Set%20member/Copy%20selected%20members%20from%20partitioned%20data%20set%20PDS.md)
     * [Join several partitioned data sets PDSs into one partitioned data set PDS](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20copy%20a%20Data%20Set%20or%20a%20Data%20Set%20member/Join%20several%20PDSs%20into%20one%20PDS.md)
     * [Join multiple Sequential Data Sets into one](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20copy%20a%20Data%20Set%20or%20a%20Data%20Set%20member/Join%20multiple%20Sequential%20Data%20Sets%20into%20one.md)
-  * [How to fill VSAM with records?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20fill%20VSAM%20with%20records.md)
-  * [How to rename a Data Set in batch?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20rename%20a%20Data%20Set%20in%20batch.md)
-  * [How to delete a Data Set or a Data Set member?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20delete%20a%20Data%20Set%20or%20a%20Data%20Set%20member.md)
-  * [How to compress a Partitioned Data Set?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20compress%20a%20Partitioned%20Data%20Set.md)
-  * [How to convert Partitioned Data Set PDS to Partitioned Data Set Extended PDSE and vice versa?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20convert%20a%20Partitioned%20Data%20Set%20to%20Partitioned%20Data%20Set%20Extended%20and%20vice%20versa.md)
-  * [How to split a Sequential Data Set or PDS member?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20split%20a%20Sequential%20Data%20Set%20or%20PDS%20member.md)
-  * [How to copy first n records of Sequential Data Set or PDS member?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20copy%20first%20n%20records%20of%20Sequential%20Data%20Set%20or%20PDS%20member.md)
-  * [How to work with a Catalog?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20work%20with%20a%20Catalog.md)
+  * [How do I fill VSAM with records?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20fill%20VSAM%20with%20records.md)
+  * [How do I rename a Data Set in batch?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20rename%20a%20Data%20Set%20in%20batch.md)
+  * [How do I delete a Data Set or a Data Set member?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20delete%20a%20Data%20Set%20or%20a%20Data%20Set%20member.md)
+  * [How do I compress a Partitioned Data Set?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20compress%20a%20Partitioned%20Data%20Set.md)
+  * [How do I convert Partitioned Data Set PDS to Partitioned Data Set Extended PDSE and vice versa?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20convert%20a%20Partitioned%20Data%20Set%20to%20Partitioned%20Data%20Set%20Extended%20and%20vice%20versa.md)
+  * [How do I split a Sequential Data Set or PDS member?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20split%20a%20Sequential%20Data%20Set%20or%20PDS%20member.md)
+  * [How do I copy first n records of Sequential Data Set or PDS member?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20copy%20first%20n%20records%20of%20Sequential%20Data%20Set%20or%20PDS%20member.md)
+  * [How do I work with a Catalog?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20work%20with%20a%20Catalog.md)
     * [Create a User Catalog](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20work%20with%20a%20Catalog.md#create-a-user-catalog)
     * [Define an alias for a User Catalog](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20work%20with%20a%20Catalog.md#define-an-alias-for-a-user-catalog)
     * [Delete an alias](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20work%20with%20a%20Catalog.md#delete-an-alias)
@@ -86,31 +89,31 @@ GRMD repository is licensed under the Apache License, Version 2.0. See [LICENSE]
     * [Disconnect a User Catalog](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20work%20with%20a%20Catalog.md#disconnect-a-user-catalog)
     * [Delete a User Catalog](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20work%20with%20a%20Catalog.md#delete-a-user-catalog)
   * [Replacing archaic JCL](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/Replacing%20archaic%20JCL%20constructs.md)
-  * [Sample solution for transferring datasets from one system to another using XMIT and ADRDSSU](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/Sample%20solution%20for%20transferring%20datasets%20using%20XMIT%20and%20ADRDSSU)
+  * [Sample solution to transfer datasets from one system to another using XMIT and ADRDSSU](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/Sample%20solution%20for%20transferring%20datasets%20using%20XMIT%20and%20ADRDSSU)
   * [JCL job template for evenly dividing the dataset into parts](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/JCL%20job%20template%20for%20evenly%20dividing%20the%20dataset%20into%20parts)
 ### System operating scenarios
-  * [Migrate one or more data sets to migration volumes](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/System%20operating%20scenarios/Migrate%20one%20or%20more%20data%20sets%20to%20migration%20volumes.md)
-  * [How to include library to current LOGON session](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20include%20library%20to%20current%20LOGON%20session.md)
+  * [How to migrate one or more data sets to migration volumes](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/System%20operating%20scenarios/Migrate%20one%20or%20more%20data%20sets%20to%20migration%20volumes.md)
+  * [How to include a library in the current LOGON session](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20include%20library%20to%20current%20LOGON%20session.md)
   * [How to make IBM Java work for TEP file "tep.jnlp"](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20make%20IBM%20Java%20work%20for%20TEP%20file%20_tep.jnlp_.md)
-  * [How to find out which data sets have used the most amount of space?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20find%20out%20which%20data%20sets%20have%20used%20the%20most%20amount%20of%20space/README.MD)
-  * [How to convert hexadecimal date to a readable date on z/OS?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20convert%20hexadecimal%20date%20to%20a%20readable%20date%20on%20zOS.md)
-  * [How to compare two data sets interactively?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20compare%20two%20data%20sets%20interactively/README.MD)
-  * [How to use 3270 emulators with larger screensize?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20use%203270%20emulators%20with%20larger%20screensize/README.MD)
-  * [How to do some changes in each member of PDS?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20do%20some%20changes%20in%20each%20member%20of%20PDS)
-  * [How to copy RTE to other LPAR?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20copy%20RTE%20to%20other%20LPAR)
+  * [How do I find out which data sets have used the most amount of space?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20find%20out%20which%20data%20sets%20have%20used%20the%20most%20amount%20of%20space/README.MD)
+  * [How do I convert a hexadecimal date to a readable date on z/OS?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20convert%20hexadecimal%20date%20to%20a%20readable%20date%20on%20zOS.md)
+  * [How do I compare two data sets interactively?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20compare%20two%20data%20sets%20interactively/README.MD)
+  * [How do I use 3270 emulators with a larger screen size?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20use%203270%20emulators%20with%20larger%20screensize/README.MD)
+  * [How do I make some changes in each member of PDS?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20do%20some%20changes%20in%20each%20member%20of%20PDS)
+  * [How do I copy RTE to another LPAR?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20copy%20RTE%20to%20other%20LPAR)
 ### z/OS System operating
 * [z/OS network commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/zOS%20network%20commands.md)
 * [JES commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/JES%20commands.md)
 * [SDSF commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/SDSF%20commands.md)
 * [XMIT](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/XMIT)
-  * [How to fix non working XMIT (enable NJE connection between two systems)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/XMIT/How%20to%20fix%20non%20working%20XMIT%20(enable%20NJE%20connection%20between%20two%20systems).md)
+  * [How do I fix nonworking XMIT (enable NJE connection between two systems)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/XMIT/How%20to%20fix%20non%20working%20XMIT%20(enable%20NJE%20connection%20between%20two%20systems).md)
   * [XMIT commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/XMIT/XMIT%20commands.md)
 * [WLM (COMING SOON, STAY TUNED)]()
-* [IPL and maintenance](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/IPL%20and%20maintenance.md)
+* [IPL and its maintenance](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/IPL%20and%20maintenance.md)
 * [Omegamon for Storage](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Omegamon%20for%20Storage)
-  * [How to create user in TEP?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Omegamon%20for%20Storage/How%20to%20create%20user%20in%20TEP)
-  * [How to send email using jcl and TEP?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Omegamon%20for%20Storage/How%20to%20send%20email%20using%20jcl%20and%20TEP)
-  * [Modify data sets from TEP](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Omegamon%20for%20Storage/Modify%20data%20sets%20from%20TEP)
+  * [How do I create a user in TEP?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Omegamon%20for%20Storage/How%20to%20create%20user%20in%20TEP)
+  * [How do I send an email using JCL and TEP?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Omegamon%20for%20Storage/How%20to%20send%20email%20using%20jcl%20and%20TEP)
+  * [How to modify data sets from TEP](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Omegamon%20for%20Storage/Modify%20data%20sets%20from%20TEP)
 * [Omegamon for DB2](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Omegamon%20for%20Db2.md)
 ### z/OS Subsystem operating
 * [DB2 commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/DB2/DB2%20commands.md)
