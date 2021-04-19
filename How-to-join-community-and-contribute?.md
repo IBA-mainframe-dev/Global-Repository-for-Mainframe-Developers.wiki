@@ -10,7 +10,7 @@ So how does contributing benefit you specifically? There's a lot of value in it,
 * Community and recognition
 
 # First Contribution
-To work with the repository, you need a GitHub account. You can create it quickly [by following the link.]()
+To work with the repository, you need a GitHub account. You can create it quickly [by following the link.](https://github.com/join)
 
 <img align="right" width="300" src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/images/fork.png" alt="fork this repository" />
 
