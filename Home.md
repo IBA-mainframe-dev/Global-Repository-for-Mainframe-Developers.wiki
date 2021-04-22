@@ -116,13 +116,21 @@ GRMD repository is licensed under the Apache License, Version 2.0. Click [LICENS
   * [How to modify data sets from TEP](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Omegamon%20for%20Storage/Modify%20data%20sets%20from%20TEP)
 * [Omegamon for DB2](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Omegamon%20for%20Db2.md)
 ### z/OS Subsystem operating
-* [DB2 commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/DB2/DB2%20commands.md)
-* [DB2 operating scenarios](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/DB2/DB2%20operating%20scenarios.md)
-* [CICS commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/CICS/CICS%20commands.md)
-* [IMS commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/IMS/IMS%20commands.md)
+* DB2
+  * [DB2 commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/DB2/DB2%20commands.md)
+  * [DB2 operating scenarios](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/DB2/DB2%20operating%20scenarios.md)
+  * [JCL](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20Subsystem%20Operating/DB2/JCL)
+* CICS
+  * [CICS commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/CICS/CICS%20commands.md)
+  * [JCL](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20Subsystem%20Operating/CICS/JCL)
+* IMS
+  * [IMS commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/IMS%20commands.md)
+  * [JCL](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20Subsystem%20Operating/IMS/JCL)
 * [TSO commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/TSO%20commands.md)
 * [USS commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/USS%20commands.md)
-* [MQ commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/MQ/MQ%20commands.md)
+* MQ
+  * [MQ commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/MQ/MQ%20commands.md)
+  * [JCL](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20Subsystem%20Operating/MQ/JCL)
 
 [![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FIBA-mainframe-dev%2FGlobal-Repository-for-Mainframe-Developers%2Fwiki&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)
 
