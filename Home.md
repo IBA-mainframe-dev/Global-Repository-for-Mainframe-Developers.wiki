@@ -128,7 +128,7 @@ GRMD repository is licensed under the Apache License, Version 2.0. Click [LICENS
   * [JCL](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20Subsystem%20Operating/IMS/JCL)
 * [TSO commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/TSO%20commands.md)
 * [USS commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/USS%20commands.md)
-* [MQ] (https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20Subsystem%20Operating/MQ)
+* [MQ](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20Subsystem%20Operating/MQ)
   * [MQ commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20Subsystem%20Operating/MQ/MQ%20commands.md)
   * [JCL](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20Subsystem%20Operating/MQ/JCL)
 
