@@ -20,6 +20,7 @@
 
 **Mainframe automation solutions and best practices**
 * [Jenkins plug in solution for running JCL jobs](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Jenkins-plug-in-solution-(IBM-z-OS-Connector)-for-running-JCL-jobs-and-manage-SCLM-on-mainframes)
+* [Azure DevOps with MF (IN PROGRESS)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Azure-DevOps-with-MF-(IN-PROGRESS))
 * [SCLM to z/OS Git migration automated scenario (COMING SOON, STAY TUNED)]()
 * [Zigi](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Zigi)
 
