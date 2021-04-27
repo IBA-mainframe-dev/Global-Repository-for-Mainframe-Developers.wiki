@@ -13,9 +13,10 @@
 //*  CHANGE PTFNAME WITH YOUR PTF NAME
 //*
 //*----------------------------------------------------
-//EX EXPORT SYMLIST=(SMPEHLQ,PTFNAME)  
+//EX EXPORT SYMLIST=(SMPEHLQ,PTFNAME,SPACE3)  
 // SET SMPEHLQ=#SMPE HLQ#
 // SET PTFNAME=#PTF NAME HERE#
+// SET SPACE3='UNIT=VIO,SPACE=(CYL,(5,1,8))'
 //*                
 //*---------------------------------------------------------------------
 //*  THIS JOB REJECTS PTF FROM GLOBAL ZONE                              
