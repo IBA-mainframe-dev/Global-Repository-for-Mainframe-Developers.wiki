@@ -5,7 +5,7 @@ Suppose you want to find large objects. We will do this using the standard utili
 1.	Open  ISMF 
 2.	Select the "Data set" menu item
 
-![ISMF interface](images/1.jpg)
+![ISMF interface](zOS System operating/System operating scenarios/How to find out which data sets have used the most amount of space/images/1.jpg)
  
 3.	Here set the following parameters:
     * Data Set Name - **\*\***
