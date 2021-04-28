@@ -101,7 +101,7 @@ GRMD repository is licensed under the Apache License, Version 2.0. Click [LICENS
   * [How do I compare two data sets interactively?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-compare-two-data-sets-interactively)
   * [How do I use 3270 emulators with a larger screen size?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-use-3270-emulators-with-larger-screensize)
   * [How do I make some changes in each member of PDS?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-do-some-changes-in-each-member-of-PDS)
-  * [How do I copy RTE to another LPAR?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-copy-RTE-to-other-LPAR)
+  * [How do I copy data sets to other LPAR?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-copy-data-sets-to-other-LPAR)
 ### z/OS System operating
 * [z/OS network commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/zOS%20network%20commands.md)
 * [JES commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/JES%20commands.md)
