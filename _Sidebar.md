@@ -51,6 +51,7 @@
 * [How to include library to current LOGON session](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-include-library-to-current-LOGON-session)
 * [How to make IBM Java work for TEP file tep.jnlp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-make-IBM-Java-work-for-TEP-file-tep.jnlp)
 * [Migrate one or more data sets to migration volumes](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Migrate-one-or-more-data-sets-to-migration-volumes)
+* [How to transfer file from Windows to zOS with command line ftp?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-transfer-file-from-Windows-to-zOS-with-command-line-ftp%3F)
 
 **Batch jobs (JCLs)**
 * [How to work with a Catalog?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20work%20with%20a%20Catalog.md)
