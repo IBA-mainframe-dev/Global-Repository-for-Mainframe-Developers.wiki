@@ -1,4 +1,4 @@
-This jobs will create a dump of data sets, send it over ftp to another LPAR and restore.
+These jobs will create a dump of data sets, send it over ftp to another LPAR and restore.
 
 ## Step 1. Dump creation and sending over FTP
 
