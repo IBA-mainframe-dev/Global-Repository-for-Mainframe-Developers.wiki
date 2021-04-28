@@ -56,6 +56,7 @@
 * [How do I convert a hexadecimal date to a readable date on z/OS?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-convert-hexadecimal-date-to-a-readable-date-on-zOS)
 * [How do I compare two data sets interactively?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-compare-two-data-sets-interactively)
 * [How do I use 3270 emulators with a larger screen size?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-use-3270-emulators-with-larger-screensize)
+* [How do I make some changes in each member of PDS?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-do-some-changes-in-each-member-of-PDS)
 
 **Batch jobs (JCLs)**
 * [How to work with a Catalog?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20work%20with%20a%20Catalog.md)
