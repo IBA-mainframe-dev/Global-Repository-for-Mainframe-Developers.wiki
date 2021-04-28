@@ -10,7 +10,7 @@ comp '#name of another dataset' excluded
 
 For instance, there are two datasets that differ in only one record.
 
-<img align="right" width="330" src="images/compare-member2.png"/>
+<img align="right" width="330" src="![member2](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20compare%20two%20data%20sets%20interactively/images/compare-member2.png)"/>
 
 ![member1](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20compare%20two%20data%20sets%20interactively/images/compare-member1.png)
 
