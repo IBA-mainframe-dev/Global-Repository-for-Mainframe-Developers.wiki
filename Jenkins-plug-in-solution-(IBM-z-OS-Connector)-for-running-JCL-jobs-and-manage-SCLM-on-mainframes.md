@@ -32,8 +32,8 @@ To get started, create Jenkins Freestyle job and in ```Build``` section, choose 
 
 An example of filling in job fields and settings is below:
 
-![alt text](zOS System operating/Mainframe automation solutions and best practices/Jenkins plug-in solution for running JCL jobs on mainframes/img/1.png "Jenkins job example")
+![alt text](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Mainframe%20automation%20solutions%20and%20best%20practices/Jenkins%20plug-in%20solution%20for%20running%20JCL%20jobs%20on%20mainframes/img/1.png)
 
 Below is an example of a successful execution of "Helloworld" job:
 
-![alt text](img/2.png "Jenkins job execution log example")
+![alt text](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Mainframe%20automation%20solutions%20and%20best%20practices/Jenkins%20plug-in%20solution%20for%20running%20JCL%20jobs%20on%20mainframes/img/2.png)
