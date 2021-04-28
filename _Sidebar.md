@@ -48,7 +48,7 @@
 * [How do I restore datasets anywhere where HSM is working?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Restore-datasets-anywhere-where-HSM-is-working)
 
 **System operating scenarios**
-* [How to include library to current LOGON session](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-include-library-to-current-LOGON-session)
+* [How to include a library in the current LOGON session](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-include-library-to-the-current-LOGON-session)
 * [How to make IBM Java work for TEP file tep.jnlp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-make-IBM-Java-work-for-TEP-file-tep.jnlp)
 * [How to migrate one or more data sets to migration volumes](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-migrate-one-or-more-data-sets-to-migration-volumes)
 * [How to transfer file from Windows to zOS with command line ftp?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-transfer-file-from-Windows-to-zOS-with-command-line-ftp%3F)
