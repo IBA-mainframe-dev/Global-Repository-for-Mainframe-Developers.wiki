@@ -1,12 +1,10 @@
-# How to copy RTE to other LPAR
-
 This jobs will create a dump of data sets, send it over ftp to another LPAR and restore.
 
 ## Step 1. Dump creation and sending over FTP
 
 This job will create a dump for `YOUR.DATA.**` and send it to `SS0X` system.
 
-[Link to clone/download from repository](./DNSVFTP)
+[Link to clone/download from repository](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20copy%20RTE%20to%20other%20LPAR/DNSVFTP)
 
 ```
 //JCLNAME1 JOB (ACCT#),COPY FTP  ',CLASS=A, 
@@ -29,17 +27,6 @@ This job will create a dump for `YOUR.DATA.**` and send it to `SS0X` system.
 //TRSOUT    DD DSN= DATASET.TRS1, 
 //             DISP=(MOD,DELETE),SPACE=(TRK,(1,1)),UNIT=SYSDA 
 //* 
-//********************************************************************* 
-//* 
-//* HSM: THIS STEP RECALLS ALL YOUR.DATA.** DATA SETS FROM MIGRATING 
-//* RESULTS: RC=0 
-//*
-//********************************************************************* 
-//HSM       EXEC PGM=IKJEFT1B,DYNAMNBR=175 
-//SYSTSPRT  DD SYSOUT=* 
-//SYSTSIN   DD * 
-HRECALL 'YOUR.DATA.**' WAIT 
-/* 
 //********************************************************************** 
 //* 
 //* DSS: THIS STEP CREATE DUMP FILE DATASET.TRS1 
@@ -90,7 +77,7 @@ QUIT
 
 This job will restore the dump
 
-[Link to clone/download from repository](./RESTOR)
+[Link to clone/download from repository](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/System%20operating%20scenarios/How%20to%20copy%20RTE%20to%20other%20LPAR/RESTOR)
  
 ```
 //RESTOR   JOB (ACCT#),'RST ',CLASS=A,                       
