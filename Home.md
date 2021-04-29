@@ -96,6 +96,7 @@ GRMD repository is licensed under the Apache License, Version 2.0. Click [LICENS
   * [How to transfer file from Windows to zOS with command line ftp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-transfer-file-from-Windows-to-zOS-with-command-line-ftp%3F)
   * [How to include a library in the current LOGON session](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-include-library-to-the-current-LOGON-session)
   * [How to make IBM Java work for TEP file "tep.jnlp"](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-make-IBM-Java-work-for-TEP-file-_tep.jnlp_)
+  * [How do I dynamically authorize a library (APF)?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-do-I-dynamically-authorize-a-library-(APF)%3F)
   * [How do I find out which data sets have used the most amount of space?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-find-out-which-data-sets-have-used-the-most-amount-of-space)
   * [How do I convert a hexadecimal date to a readable date on z/OS?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-convert-hexadecimal-date-to-a-readable-date-on-zOS)
   * [How do I compare two data sets interactively?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-compare-two-data-sets-interactively)
