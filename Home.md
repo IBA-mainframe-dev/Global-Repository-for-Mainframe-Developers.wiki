@@ -105,7 +105,7 @@ GRMD repository is licensed under the Apache License, Version 2.0. Click [LICENS
   * [How do I copy data sets to other LPAR?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-copy-data-sets-to-other-LPAR)
 ### z/OS System operating
 * [z/OS network commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/zOS%20network%20commands.md)
-* [JES commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/JES%20commands.md)
+* [JES commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JES-commands)
 * [SDSF commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/SDSF-commands)
 * [XMIT](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/XMIT)
   * [How do I fix nonworking XMIT (enable NJE connection between two systems)?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/XMIT/How%20to%20fix%20non%20working%20XMIT%20(enable%20NJE%20connection%20between%20two%20systems).md)
