@@ -52,6 +52,7 @@ GRMD repository is licensed under the Apache License, Version 2.0. Click [LICENS
   * [HSM dataset_level commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/HSM-dataset-level-commands)
   * [HSM system commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/HSM-system-commands)
   * [How do I restore datasets anywhere where HSM is working?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Restore-datasets-anywhere-where-HSM-is-working)
+  * [How to migrate one or more data sets to migration volumes](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-migrate-one-or-more-data-sets-to-migration-volumes)
 ### RACF
   * [RACF commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/RACF-commands)
   * [RACF scenarios](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/RACF-scenarios)
@@ -93,7 +94,6 @@ GRMD repository is licensed under the Apache License, Version 2.0. Click [LICENS
   * [JCL job template for evenly dividing the dataset into parts](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-template-for-evenly-dividing-the-dataset-into-parts)
 ### System operating scenarios
   * [How to transfer file from Windows to zOS with command line ftp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-transfer-file-from-Windows-to-zOS-with-command-line-ftp%3F)
-  * [How to migrate one or more data sets to migration volumes](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-migrate-one-or-more-data-sets-to-migration-volumes)
   * [How to include a library in the current LOGON session](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-include-library-to-the-current-LOGON-session)
   * [How to make IBM Java work for TEP file "tep.jnlp"](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-make-IBM-Java-work-for-TEP-file-_tep.jnlp_)
   * [How do I find out which data sets have used the most amount of space?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-find-out-which-data-sets-have-used-the-most-amount-of-space)
