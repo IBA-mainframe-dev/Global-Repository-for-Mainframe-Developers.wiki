@@ -65,14 +65,14 @@
 **z/OS Subsystem operating**
 * DB2
 
- + [DB2 commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/DB2-commands) 
- + [DB2 operating scenarios](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/DB2-operating-scenarios) 
+   * [DB2 commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/DB2-commands) 
+   * [DB2 operating scenarios](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/DB2-operating-scenarios) 
  + [JCL](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20Subsystem%20Operating/DB2/JCL) 
      + [How to alter DB2 tablespace with DROP PENDING CHANGES](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-alter-DB2-tablespace-with-DROP-PENDING-CHANGES) 
      + [How to make a full DB2 tablespace image copy](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-make-a-full-DB2-tablespace-image-copy) 
      + [How to reorganize DB2 tablespace with SCOPE PENDING](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-reorganize-DB2-tablespace-with-SCOPE-PENDING) 
      + [How to reorganize DB2 tablespace](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-reorganize-DB2-tablespace) 
-**CICS**
+* CICS
 
  + [CICS commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/CICS-commands) 
  + [JCL](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20Subsystem%20Operating/CICS/JCL#readme) 
