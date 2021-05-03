@@ -63,9 +63,6 @@
 * [How to work with a Catalog?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20work%20with%20a%20Catalog.md)
 
 **z/OS Subsystem operating**
-<details>
 <summary>DB2</summary>
 * How do I copy RTE to another LPAR?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-copy-RTE-to-other-LPAR)
 + * How do I copy RTE to another LPAR?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-copy-RTE-to-other-LPAR)
-
-</details>
