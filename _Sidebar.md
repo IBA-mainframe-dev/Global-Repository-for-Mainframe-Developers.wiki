@@ -62,6 +62,21 @@
 **Batch jobs (JCLs)**
 * [How to work with a Catalog?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20work%20with%20a%20Catalog.md)
 
+**z/OS System operating**
+* [z/OS network commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/zOS-network-commands)
+* [JES commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JES-commands)
+* [SDSF commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/SDSF-commands)
+* [XMIT](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/XMIT)
+   * [How do I fix nonworking XMIT (enable NJE connection between two systems)?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-fix-non-working-XMIT-(enable-NJE-connection-between-two-systems))
+   * [XMIT commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/XMIT-commands)
+* [WLM (COMING SOON, STAY TUNED)]()
+* [IPL and its maintenance](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/IPL-and-maintenance)
+* [Omegamon for Storage](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Omegamon%20for%20Storage)
+   * [How do I create a user in TEP?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-create-user-in-TEP)
+   * [How do I send an email using JCL and TEP?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-send-email-using-jcl-and-TEP)
+   * [How to modify data sets from TEP](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-modify-data-sets-from-TEP)
+* [Omegamon for DB2](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Omegamon-for-Db2)
+
 **z/OS Subsystem operating**
 * [DB2](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20Subsystem%20Operating/DB2)
    * [DB2 commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/DB2-commands) 
