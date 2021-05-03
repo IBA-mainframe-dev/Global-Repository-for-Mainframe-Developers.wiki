@@ -67,4 +67,6 @@
   <summary markdown="span">DB2</summary>
 
  + [DB2 commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/DB2-commands) 
+ + [DB2 operating scenarios](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/DB2-operating-scenarios) 
+ + [DB2 commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/DB2-commands) 
 </details>
