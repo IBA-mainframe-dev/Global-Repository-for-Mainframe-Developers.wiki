@@ -64,10 +64,13 @@
 
 **z/OS Subsystem operating**
 <details>
-  <summary markdown="span">[DB2](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20Subsystem%20Operating/DB2)</summary>
+  <summary markdown="span">DB2</summary>
 
  + [DB2 commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/DB2-commands) 
  + [DB2 operating scenarios](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/DB2-operating-scenarios) 
  + [JCL](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20Subsystem%20Operating/DB2/JCL) 
-     + [DB2 commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/DB2-commands) 
+     + [How to alter DB2 tablespace with DROP PENDING CHANGES](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-alter-DB2-tablespace-with-DROP-PENDING-CHANGES) 
+     + [How to make a full DB2 tablespace image copy](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-make-a-full-DB2-tablespace-image-copy) 
+     + [How to reorganize DB2 tablespace with SCOPE PENDING](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-reorganize-DB2-tablespace-with-SCOPE-PENDING) 
+     + [How to reorganize DB2 tablespace](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-reorganize-DB2-tablespace) 
 </details>
