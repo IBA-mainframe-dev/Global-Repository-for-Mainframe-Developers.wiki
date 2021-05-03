@@ -63,8 +63,7 @@
 * [How to work with a Catalog?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20work%20with%20a%20Catalog.md)
 
 **z/OS Subsystem operating**
-<details>
-  <summary markdown="span">DB2</summary>
+* DB2
 
  + [DB2 commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/DB2-commands) 
  + [DB2 operating scenarios](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/DB2-operating-scenarios) 
