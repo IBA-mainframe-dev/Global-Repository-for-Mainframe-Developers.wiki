@@ -79,12 +79,10 @@
 
  + [CICS commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/CICS-commands) 
  + [JCL](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20Subsystem%20Operating/CICS/JCL#readme) 
-
 </details>
 <details>
   <summary markdown="span">IMS</summary>
 
  + [IMS commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/IMS-commands) 
  + [JCL](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20Subsystem%20Operating/IMS/JCL#readme) 
-
 </details>
