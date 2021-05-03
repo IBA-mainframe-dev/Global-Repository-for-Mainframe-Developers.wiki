@@ -65,7 +65,7 @@
 **z/OS Subsystem operating**
 <details>
 <summary>DB2</summary>
-+ How do I copy RTE to another LPAR?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-copy-RTE-to-other-LPAR)
-+ How do I copy RTE to another LPAR?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-copy-RTE-to-other-LPAR)
++ * How do I copy RTE to another LPAR?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-copy-RTE-to-other-LPAR)
++ * How do I copy RTE to another LPAR?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-copy-RTE-to-other-LPAR)
 
 </details>
