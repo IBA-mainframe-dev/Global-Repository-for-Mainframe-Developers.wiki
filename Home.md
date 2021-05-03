@@ -124,7 +124,7 @@ GRMD repository is licensed under the Apache License, Version 2.0. Click [LICENS
   * [DB2 operating scenarios](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/DB2-operating-scenarios)
   * [JCL](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20Subsystem%20Operating/DB2/JCL)
 * [CICS](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20Subsystem%20Operating/CICS)
-  * [CICS commands](hhttps://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/CICS-commands)
+  * [CICS commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/CICS-commands)
   * [JCL](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20Subsystem%20Operating/CICS/JCL#readme)
 * [IMS](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20Subsystem%20Operating/IMS)
   * [IMS commands](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/IMS-commands)
