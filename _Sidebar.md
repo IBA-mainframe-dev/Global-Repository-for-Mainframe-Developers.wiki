@@ -62,12 +62,7 @@
 **Batch jobs (JCLs)**
   * [How to automate checking for normal completion of a job (counting the number of lines)?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-automate-checking-for-normal-completion-of-a-job-(counting-the-number-of-lines))
   * [How do I create a Data Set or a Data Set member?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-do-I-create-a-Data-Set-or-a-Data-Set-member%3F)
-  * [How do I copy a Data Set or a Data Set member?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20copy%20a%20Data%20Set%20or%20a%20Data%20Set%20member)
-    * [Copy a PDS member to the new Sequential Data Set and vice versa](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Copy-a-PDS-member-to-new-Sequential-Data-Set-and-vice-versa)
-    * [Copy a Partitioned Data Set PDS](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Copy-a-Partitioned-Data-Set-PDS)
-    * [Copy selected members from partitioned data set PDS](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Copy-selected-members-from-partitioned-data-set-PDS)
-    * [Join several partitioned data sets PDSs into one partitioned data set PDS](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Join-several-partitioned-data-sets-PDSs-into-one-partitioned-data-set-PDS)
-    * [Join multiple Sequential Data Sets into one](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Join-multiple-Sequential-Data-Sets-into-one)
+  * [How do I copy a Data Set or a Data Set member?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-do-I-copy-a-Data-Set-or-a-Data-Set-member%3F)
   * [How do I fill VSAM with records?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-fill-VSAM-with-records)
   * [How do I rename a Data Set in batch?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-do-I-rename-a-Data-Set-in-batch%3F)
   * [How do I delete a Data Set or a Data Set member?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-do-I-delete-a-Data-Set-or-a-Data-Set-member%3F)
