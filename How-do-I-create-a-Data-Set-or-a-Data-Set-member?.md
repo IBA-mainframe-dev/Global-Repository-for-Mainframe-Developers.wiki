@@ -1,0 +1,7 @@
+  * [How do I create a Data Set or a Data Set member?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Batch%20jobs%20(JCLs)/How%20to%20create%20a%20Data%20Set%20or%20a%20Data%20Set%20member)
+    * [Create a new member in a Data Set](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Create-a-new-member-in-a-Data-Set)
+    * [Create a Partitioned Data Set](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Create-a-Partitioned-Data-Set)
+    * [Create an Extended Partitioned Data Set](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Create-an-Extented-Partitioned-Data-Set)
+    * [Create a Physical Sequential Large (PS-L) Data Set](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Create-a-Physical-Sequential-Large-(PS-L)-Data-Set)
+    * [Create a Sequential Data Set](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Create-a-Sequential-Data-Set-in-batch)
+    * [Create a VSAM Data set](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Create-a-VSAM-Data-set)
