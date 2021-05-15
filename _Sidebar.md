@@ -58,7 +58,7 @@
 * [How do I compare two data sets interactively?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-compare-two-data-sets-interactively)
 * [How do I use 3270 emulators with a larger screen size?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-use-3270-emulators-with-larger-screensize)
 * [How do I make some changes in each member of PDS?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-do-some-changes-in-each-member-of-PDS)
-* [How do I copy RTE to another LPAR?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-copy-RTE-to-other-LPAR)
+* [How do I copy data sets to other LPAR?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-copy-RTE-to-other-LPAR)
 
 **Batch jobs (JCLs)**
   * [How to automate checking for normal completion of a job (counting the number of lines)?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-automate-checking-for-normal-completion-of-a-job-(counting-the-number-of-lines))
