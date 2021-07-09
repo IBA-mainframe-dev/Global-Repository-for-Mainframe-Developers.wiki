@@ -23,7 +23,7 @@ Example:
 ```
 
 **`addCommentToJira.sh`**
-```
+```sh
 echo "reading input parameters"
 baseJiraURL=$1
 jiraProjectKey=$2
