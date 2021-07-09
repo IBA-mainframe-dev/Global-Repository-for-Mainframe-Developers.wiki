@@ -27,7 +27,7 @@ OK code is 200.
 JSON object should be not empty.
 
 **`attachFileToJiraLin.sh`**
-```
+```sh
 #! /bin/bash
 
 echo reading parameters
