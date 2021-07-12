@@ -11,7 +11,7 @@ Execution format::
 ```
 baseJiraURL                       host name of the Jira server. For example: jira.dc-iba.by
 jiraProjectKey                    Jira project key. For example: DVASS
-issueID                           key and number ofthe issue. For  example: DVASS-19
+issueID                           key and number of the issue. For example: DVASS-19
 comment                           comment Json format to be added to Jira issue. For example
 				  '{"body":"test comment"}'
 JiraUser/JiraPassword		  auth information to connect to Jira
