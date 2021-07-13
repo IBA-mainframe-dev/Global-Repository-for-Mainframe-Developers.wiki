@@ -10,7 +10,7 @@ Execution format::
 ```
 
 ```
-baseJiraURL                       host name of the Jira server. For example: jira.dc-iba.by
+baseJiraURL                       host name of the Jira server. For example: jira.test.by
 jiraProjectKey                    Jira project key. For example: TEST
 issueID                           key and number of the issue. For  example: TEST-17
 newStatus                         ID of new status (in different Jira’s ID’s differ)
@@ -19,7 +19,7 @@ JiraUser/JiraPassword		      auth information to connect to Jira
 
 Example:
 ```
->./changeJiraTicketStatus.sh jira.dc-iba.by TEST TEST-17 31 jiraUser JiraPwd
+>./changeJiraTicketStatus.sh jira.test.by TEST TEST-17 31 jiraUser JiraPwd
 ```
 
 **`changeJiraTicketStatus.sh`**
@@ -54,5 +54,5 @@ def transitionDone       = [ transition: [ id: '31' ] ]
 ```
 To change a ticket status from `TO DO` to `IN PROGRESS`
 ```
->./changeJiraTicketStatus.sh jira.dc-iba.by TEST TEST-17 21 jiraUser JiraPwd
+>./changeJiraTicketStatus.sh jira.test.by TEST TEST-17 21 jiraUser JiraPwd
 ```
