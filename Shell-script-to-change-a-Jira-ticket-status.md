@@ -36,7 +36,7 @@ echo "baseJiraURL=${baseJiraURL}"
 echo "jiraProjectKey=${jiraProjectKey}"
 echo "issueID=${issueID}"
 
-curl -L --post301 -D- -u ${JiraUser}:${JiraPassword} -X POST --data '{ "update": "transition": { "id": "${newStatus}" } }' -H "Content-Type: application/json" http://jira/rest/api/2/issue/${issueID}/transitions
+curl -u ${JiraUser}:${JiraPassword} -X POST --data '{ "update": "transition": { "id": "${newStatus}" } }' -H "Content-Type: application/json" http://${baseJiraURL}/rest/api/2/issue/${issueID}/transitions
 
 ```
 
