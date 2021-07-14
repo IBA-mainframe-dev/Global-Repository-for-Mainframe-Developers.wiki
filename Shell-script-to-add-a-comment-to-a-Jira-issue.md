@@ -9,9 +9,9 @@ Execution format::
 >./addCommentToJira.sh [baseJiraURL] [jiraProjectKey] [issueID] [comment] [JiraUser] [JiraPassword]
 ```
 ```
-baseJiraURL                       host name of the Jira server. For example: jira.dc-iba.by
-jiraProjectKey                    Jira project key. For example: DVASS
-issueID                           key and number of the issue. For example: DVASS-19
+baseJiraURL                       host name of the Jira server. For example: jira.test.by
+jiraProjectKey                    Jira project key. For example: TEST
+issueID                           key and number of the issue. For example: TEST-19
 comment                           comment Json format to be added to Jira issue. For example
 				  '{"body":"test comment"}'
 JiraUser/JiraPassword		  auth information to connect to Jira
@@ -19,7 +19,7 @@ JiraUser/JiraPassword		  auth information to connect to Jira
 
 Example:
 ```
->./addCommentToJira.sh jira.dc-iba.by DVASS DVASS-19 '{"body":"test comment"}' jiraUser JiraPwd
+>./addCommentToJira.sh jira.test.by TEST TEST-19 '{"body":"test comment"}' jiraUser JiraPwd
 ```
 
 **`addCommentToJira.sh`**
