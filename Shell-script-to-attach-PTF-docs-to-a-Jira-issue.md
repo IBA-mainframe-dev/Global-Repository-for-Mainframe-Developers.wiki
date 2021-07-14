@@ -16,8 +16,8 @@ Execution format::
 >./attachPTFdocs.sh [jiraID] [baseJiraURL] [JiraUser] [JiraPassword]
 ```
 ```
-jiraID                            key and number ofthe issue. For  example: DVASS-225
-baseJiraURL                       host name of the Jira server. For example: jira.dc-iba.by
+jiraID                            key and number ofthe issue. For  example: TEST-225
+baseJiraURL                       host name of the Jira server. For example: jira.test.by
 JiraUser/JiraPassword		  auth information to connect to Jira
 ```
 
@@ -25,7 +25,7 @@ Example:
 ```
 >./attachPTFdocs.sh ${jiraID} ${BASE_JIRA_URL} $USERNAME $PASSWORD
 
->./attachPTFdocs.sh DVASS-225 jira.dc-iba.by $USERNAME $PASSWORD
+>./attachPTFdocs.sh TEST-225 jira.test.by $USERNAME $PASSWORD
 ```
 
 **`attachPTFdocs.sh`**
