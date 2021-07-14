@@ -9,38 +9,47 @@
 ## Examples for running the script:
 ### Slack
 ```sh
-bash Script <JiraIdName> <JiraPassword> <NumberOfIssue> <DirectoryForFile> slack <HookSlack 
+bash Script <baseJiraURL> <jiraUser> <jiraPassword> <issueID> <DirectoryForFile> slack <HookSlack>
 ```
 
 <T01DWK7PKCY/B01D70VUBMH/BfjzoOeNm64NrtR6mLuVfLfe> part of hooks url passed as parameter 													
 
 ### Email
 ```sh
-bash Script <JiraIdName> <JiraPassword> <NumberOfIssue> <DirectoryForFile> email <EmailRecipient>
+bash Script <baseJiraURL> <jiraUser> <jiraPassword> <issueID> <DirectoryForFile> email <EmailRecipient>
 ```
 
 ### Application
 ```sh
-bash Script <JiraIdName> <JiraPassword> <NumberOfIssue> <DirectoryForFile> app <NameScriptOrApplication>
+bash Script <baseJiraURL> <jiraUser> <jiraPassword> <issueID> <directoryForFile> app <NameScriptOrApplication>
+```
+
+```
+baseJiraURL                       host name of the Jira server. For example: jira.test.by
+JiraUser/JiraPassword		  auth information to connect to Jira
+issueID                           key and number of the issue. For example: TEST-19
+path                              path name where result.txt data stored
+optionSendMail                    options: slack, email or app
 ```
 
 **`Script`**:
 
-Before run specify `**EMAIL ADDRESS**` and `**PASSWORD**` in the script
+If needed, specify `**EMAIL ADDRESS**` and `**PASSWORD**` in the script
 
 ```sh
-email=$1
-password=$2
-issueNumber=$3
-path=$4
-optionSendMail=$5
-to=$6
+baseJiraURL=$1
+jiraUser=$2
+jiraPassword=$3
+issueID=$4
+path=$5
+optionSendMail=$6
+to=$7
 
 from=**EMAIL ADDRESS**
 emailPasswordForSendMail=**PASSWORD**
 
 function curlFunction {
-        curl -L -D- -u $email:$password -X GET -H "X-Atlassian-Token: nocheck" https://jira.dc-iba.by/rest/api/2/issue/DVASS-$issueNumber?fields=status > /$path/result.txt
+        curl -L -D- -u $jiraUser:$jiraPassword -X GET -H "X-Atlassian-Token: nocheck" https://$baseJiraURL/rest/api/2/issue/$issueID?fields=status > /$path/result.txt
         value=`cat result.txt`
 }
 
@@ -81,7 +90,7 @@ function sendMailToEmail {
 function startApplication {
         echo `bash "$to" "$msg"`
 
-	# Also we can started different applications
+	# Also it's possible to start different applications
 	# `libreoffice --writer`
 }
 
@@ -97,7 +106,7 @@ do
         parsingFunctionSecondMethod
 
         if [[ "$previosSt" != "$status" ]]; then
-                msg="Status of DVASS-$issueNumber ticket was changed from '$previosSt' to '$status'"
+                msg="Status of $issueID ticket was changed from '$previosSt' to '$status'"
                 # echo "$msg"
                 if [[ "$optionSendMail" == slack ]]; then
                         sendMailToSlack
