@@ -41,7 +41,7 @@ curl -L  --post301 -D- -u ${JiraUser}:${JiraPassword} -X POST --data "${resolved
 
 The ID of each status, including the custom one, can be determined by viewing the html code of the Jira ticket page when selecting statuses. Because in different Jira’s ID’s differ, including for standard statuses. This is the fastest way to find them.
 
-[ pic ]
+![](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/images/jira_ticket_statuses.png)
 
 We can save them in advance because they don't change:
 ```
