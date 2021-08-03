@@ -19,7 +19,7 @@
 * [What should I do if RECEIVE ends with RC=12?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/What-should-you-do-if-RECEIVE-ends-with-RC=12%3F)
 
 **Mainframe automation solutions and best practices**
-* [Mainframe DevOps tutorial – How We Bring DevOps and Automation to Mainframe](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Mainframe-DevOps-tutorial-%E2%80%93-How-We-Bring-DevOps-and-Automation-to-Mainframe)
+* [Mainframe DevOps tutorial – How We Bring DevOps and Automation to Mainframe](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/DevOps-tutorial-%E2%80%93-How-We-Bring-Automation-to-the-Mainframe)
 * [Jenkins plug in solution for running JCL jobs](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Jenkins-plug-in-solution-(IBM-z-OS-Connector)-for-running-JCL-jobs-and-manage-SCLM-on-mainframes)
 * [Mainframe troubleshooting platform - APPULSE](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Mainframe-troubleshooting-platform---APPULSE)
 * [Azure DevOps with MF (IN PROGRESS)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Azure-DevOps-with-MF-(IN-PROGRESS))
