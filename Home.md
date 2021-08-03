@@ -26,7 +26,7 @@ GRMD repository is licensed under the Apache License, Version 2.0. Click [LICENS
 
 Recently our team has been working closely on the processes of automating software development, testing and maintenance on mainframes. And we want to share the results with you. We hope they will help you to do DevOps on your mainframes.
 
-* [Our experience in implementing DevOps approaches and automation on the mainframes](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Mainframe-DevOps-tutorial-%E2%80%93-How-We-Bring-DevOps-and-Automation-to-Mainframe)
+* [Our experience in implementing DevOps approaches and automation on the mainframes](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/DevOps-tutorial-%E2%80%93-How-We-Bring-Automation-to-the-Mainframe)
 
 ## Repository content:
 ### Mainframe automation solutions and best practices (IN PROGRESS)
