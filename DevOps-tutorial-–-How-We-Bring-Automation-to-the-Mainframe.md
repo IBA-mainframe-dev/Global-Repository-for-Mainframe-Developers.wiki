@@ -1,4 +1,4 @@
-Mainframe needs an update.
+**Mainframe needs an update.**
 
 While mainframe continues to provide a lot of value to many different organizations, some of its elements remain stuck in the past and are still performed sub-optimally.
 
