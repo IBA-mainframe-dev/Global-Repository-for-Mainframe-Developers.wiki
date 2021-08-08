@@ -18,7 +18,7 @@ Overall, we will present our approach with as much flexibility as possible, to m
 And to give you a comprehensive approach to mainframe DevOps, we will try to cover as many of the stages within the common DevOps “infinity sight” framework as possible.
 
 <p align="center">
-<img src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Mainframe%20automation%20solutions%20and%20best%20practices/Mainframe%20DevOps%20tutorial/images/image1.png" width="700" alt="DevOps infinity ring">
+<img src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/images/mfarticleimages/image1.png" width="700" alt="DevOps infinity ring">
 </p>
 
 ## Table of Contents: How to Bring DevOps and Automation to Mainframe
