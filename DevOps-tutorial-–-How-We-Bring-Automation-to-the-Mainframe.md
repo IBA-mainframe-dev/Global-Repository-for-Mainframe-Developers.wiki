@@ -59,7 +59,7 @@ All of the tools used in our example are open-source, and any stage of the autom
 ## How to Use ZIGI ISPF Git Interface and Git for z/OS to Bring “One Push Button” to Mainframe
 
 <p align="center">
-<img src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Mainframe%20automation%20solutions%20and%20best%20practices/Mainframe%20DevOps%20tutorial/images/image14.png" alt="ZIGI interface panel">
+<img src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/images/mfarticleimages/image14.png" width="600" alt="ZIGI interface panel">
 </p>
 
 We use Git for z/OS and the ZIGI ISPF interface to create a “One Push Button” pipeline in mainframe, and to rapidly deliver code changes and fixes to production. Together, they create a convenient format to work with Git right on the mainframe in the 3270 session.
@@ -183,7 +183,7 @@ To do so, you must write test descriptions as test cases. You then need to store
 There are many test management systems (TMS), including TestLink, TestRail, and BugZilla. We prefer TestLink for test automation because it has a good API that lets you integrate with a wide range of other software.
 
 <p align="center">
-<img src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Mainframe%20automation%20solutions%20and%20best%20practices/Mainframe%20DevOps%20tutorial/images/image8.png">
+<img src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/images/mfarticleimages/image8.png" width="600" alt="TestLink logo">
 </p>
 
 TestLink is a freeware TMS that drives software quality assurance. With it, you can manage different test-related artifacts — like cases, suites, plans, and builds — and you can run execution reports and statistics through a web browed user interface.
@@ -218,7 +218,7 @@ After you install TestLink on your server, you must install the TestLink plugin.
 *Note:* Remember that this plugin is open source (https://github.com/jenkinsci/testlink-plugin) and can be easily modified to suit your needs.
 
 <p align="center">
-<img src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Mainframe%20automation%20solutions%20and%20best%20practices/Mainframe%20DevOps%20tutorial/images/image12.png">
+<img src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/images/mfarticleimages/image12.png" width="600">
 </p>
 
 Where
@@ -230,17 +230,17 @@ Where
 To connect a test case in TestLink with a corresponding test class in Git, you first must add a new custom field.
 
 <p align="center">
-<img src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Mainframe%20automation%20solutions%20and%20best%20practices/Mainframe%20DevOps%20tutorial/images/image6.png">
+<img src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/images/mfarticleimages/image6.png">
 </p>
 
 Then, you must put the Git test class name into this field.
 
 <p align="center">
-<img src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Mainframe%20automation%20solutions%20and%20best%20practices/Mainframe%20DevOps%20tutorial/images/image4.png">
+<img src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/images/mfarticleimages/image4.png">
 </p>
 
 <p align="center">
-<img src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Mainframe%20automation%20solutions%20and%20best%20practices/Mainframe%20DevOps%20tutorial/images/image9.png">
+<img src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/images/mfarticleimages/image9.png">
 </p>
  
 Finally, you must setup the Jenkins TestLink plugin as we previously described. You will now be able to execute tests from Jenkins, and your test results — as well as any JIRA bug issues opened for the failed tests — will automatically be added to the corresponding test execution records.
@@ -248,7 +248,7 @@ Finally, you must setup the Jenkins TestLink plugin as we previously described. 
 To review them, just click on the gamepad icon on the top panel (“Test Execution”) and select the appropriate test build number or name.
 
 <p align="center">
-<img src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Mainframe%20automation%20solutions%20and%20best%20practices/Mainframe%20DevOps%20tutorial/images/image3.png">
+<img src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/images/mfarticleimages/image3.png">
 </p>
 
 [**Back to table of contents**](#table-of-contents-how-to-bring-devops-and-automation-to-mainframe)
@@ -256,7 +256,7 @@ To review them, just click on the gamepad icon on the top panel (“Test Executi
 ## SonarQube Enterprise - Code Analysis and Quality Gate
 
 <p align="center">
-<img src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Mainframe%20automation%20solutions%20and%20best%20practices/Mainframe%20DevOps%20tutorial/images/image11.png">
+<img src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/images/mfarticleimages/image11.png" width="600">
 </p>
 
 SonarQube is an industry-leading tool for code analysis that automatically finds and corrects logical, security, and vulnerability issues in source code. It supports PL/I and COBOL and integrates well into mainframe CI/CD processes.
@@ -303,7 +303,7 @@ When we talk about “Deploy”, we include every step, process, and activity ne
 ## Automated SMP/E installation and management
 
 <p align="center">
-<img src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Mainframe%20automation%20solutions%20and%20best%20practices/Mainframe%20DevOps%20tutorial/images/image5.png">
+<img src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/images/mfarticleimages/image5.png">
 </p>
 
 You don’t need to manually install the new PTF into SMP/E. Instead, you can call JCL jobs to RECEIVE/APPLY/ACCEPT PTF directly from CI/CD pipeline. If there is any failure, you can perform automatic rollbacks by calling REJECT/RESTORE JCLs.
@@ -350,7 +350,7 @@ With Planning and Monitoring, teams can quickly and automatically respond to deg
 ## Integrating Jira into the Jenkins pipeline’s processes — like tracking issues and statuses, and managing documents — and into test management systems — like tracking deployment status, and automatically generating reports
 
 <p align="center">
-<img src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Mainframe%20automation%20solutions%20and%20best%20practices/Mainframe%20DevOps%20tutorial/images/image13.png">
+<img src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/images/mfarticleimages/image13.png" width="500">
 </p>
 
 JIRA is a common choice for project management and bug tracking, and it includes a range of useful features. These include:
@@ -393,7 +393,7 @@ Here are Jenkins pipeline code examples (declarative syntax):
 Here, you can determine the ID of each status — including the custom one —by selecting statuses and viewing the html code of the Jira ticket page. IDs differ between Jira instances, including for standard statuses, so this is the fastest way to find them.
 
 <p align="center">
-<img src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Mainframe%20automation%20solutions%20and%20best%20practices/Mainframe%20DevOps%20tutorial/images/image7.png">
+<img src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/images/mfarticleimages/image7.png" width="600">
 </p>
 
 They don’t change, so you can save them in advance:
@@ -415,7 +415,7 @@ Where
 JiraAddComment idOrKey: "${JiraID}", comment: 'Jenkins Pipeline is started', site: "${JiraSite}"
 ```
 <p align="center">
-<img src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Mainframe%20automation%20solutions%20and%20best%20practices/Mainframe%20DevOps%20tutorial/images/image2.png">
+<img src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/images/mfarticleimages/image2.png">
 </p>
 
 3. Test failure - open new bug ticket, example:
