@@ -145,19 +145,6 @@ To build code on the mainframe, you must run various jobs. To do so with DevOps,
 
 There are a few ways you can do this.
 
-## IBM z/OS Connector Jenkins plugin
-
-This plugin uses an FTP connection to IBM z/OS LPAR. Most often, it is used to run JCL jobs on z/OS, but you can also configure your SCLM project on z/OS and then check for the changes via Jenkins.  
-
-**Here’s the official z/OS Connector plugin Jenkins hub:** [https://plugins.jenkins.io/zos-connector/](https://plugins.jenkins.io/zos-connector/)
-
-**Installation**
-
-To install this plugin, use our modified .hpi (source) file. With it, you will open Jenkins and then switch to the "Manage Jenkins" tab, then to "Manage Plugins" (System Configuration) -> "Advanced" tab -> "Upload Plugin" section.
-
-**Here’s configuration steps and other information about the z/OS Connector:**
-[https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Jenkins-plug-in-solution-(IBM-z-OS-Connector)-for-running-JCL-jobs-and-manage-SCLM-on-mainframes](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Jenkins-plug-in-solution-(IBM-z-OS-Connector)-for-running-JCL-jobs-and-manage-SCLM-on-mainframes)
-
 ## Shell Scripts
 
 You can also use Shell script to run JCL jobs on the mainframe via FTP.
@@ -180,6 +167,21 @@ You can also group regularly repeated z/OS actions into one JCL job that can be 
 Below, we have prepared JCL scripts to automate the actions we need to perform on the mainframe. (These steps are part of our fully automated pipeline.)
 
 Here are available automated options that we use in our pipeline example:
+* [Shell script for running JCL jobs on the mainframe via ftp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Shell-script-for-running-JCL-jobs-on-the-mainframe-via-ftp)
+* [Shell script for datasets transfering from UNIX to the mainframe via ftp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Shell-script-for-datasets-transfering-from-UNIX-to-the-mainframe-via-ftp)
+
+## IBM z/OS Connector Jenkins plugin
+
+This plugin uses an FTP connection to IBM z/OS LPAR. Most often, it is used to run JCL jobs on z/OS, but you can also configure your SCLM project on z/OS and then check for the changes via Jenkins.  
+
+**Here’s the official z/OS Connector plugin Jenkins hub:** [https://plugins.jenkins.io/zos-connector/](https://plugins.jenkins.io/zos-connector/)
+
+**Installation**
+
+To install this plugin, use our modified .hpi (source) file. With it, you will open Jenkins and then switch to the "Manage Jenkins" tab, then to "Manage Plugins" (System Configuration) -> "Advanced" tab -> "Upload Plugin" section.
+
+**Here’s configuration steps and other information about the z/OS Connector:**
+[https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Jenkins-plug-in-solution-(IBM-z-OS-Connector)-for-running-JCL-jobs-and-manage-SCLM-on-mainframes](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Jenkins-plug-in-solution-(IBM-z-OS-Connector)-for-running-JCL-jobs-and-manage-SCLM-on-mainframes)
 
 ## Automated PTF building using REXX script
 
