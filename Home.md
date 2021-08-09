@@ -40,7 +40,6 @@ Recently our team has been working closely on the processes of automating softwa
     * [Shell script to change a Jira ticket status](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Shell-script-to-change-a-Jira-ticket-status)
     * [Shell script to track Jira ticket status](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Shell-script-to-track-Jira-ticket-status)
   * [Azure DevOps with MF (IN PROGRESS)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Azure-DevOps-with-MF-(IN-PROGRESS))
-  * [SCLM to z/OS Git migration | automated scenario (COMING SOON, STAY TUNED)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/tree/master/zOS%20System%20operating/Mainframe%20automation%20solutions%20and%20best%20practices/SCLM%20to%20Git%20for%20zOS%20migration%20(COMING%20SOON%2C%20STAY%20TUNED))
   * [Zigi](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Zigi)
 ### zOS DevOps scripts
   * [Shell script to run JCL jobs on the mainframe via ftp](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Shell-script-for-running-JCL-jobs-on-the-mainframe-via-ftp)
