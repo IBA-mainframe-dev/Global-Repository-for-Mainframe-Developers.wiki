@@ -321,7 +321,7 @@ Here’s a list of JCL scripts and templates we use to automate work with SMP/E:
 
 [**Back to table of contents**](#table-of-contents-how-to-bring-devops-and-automation-to-mainframe)
 
-## Operate
+# Operate
 
 Operational tasks include running a wide range of jobs on mainframe. These include:
 * Helping QA create conditions for stress tests and load testing.
