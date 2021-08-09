@@ -119,6 +119,20 @@ conda install -c <channel> git
 
 [**Back to table of contents**](#table-of-contents-how-to-bring-devops-and-automation-to-mainframe)
 
+## Jenkins MF pipeline code example
+
+In this article, we want to give an example of a Jenkins Declarative Pipeline code, which implements the DevOps practices on the mainframe.
+This Jenkins pipeline example is not the only correct approach, since all cases are individual and the silver bullet does not exist - our goal is to help define the approaches and the tool stack to provide a clear example and a starting point from which to start your mainframe DevOps journey.
+
+*NOTE:* This pipeline is an example and is in the process of improvement and development. If you have any suggestions or comments, you can open an issue or create a pull request.
+
+Pipeline consists of 13 stages. Each stage is responsible for a specific scope of tasks.
+<p align="center">
+<img src="https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/images/mfarticleimages/Pipeline%20stages.png" width="900" alt="Jenkins pipeline stages">
+</p>
+
+[A detailed article of environment creation, all the necessary dependencies and the Jenkins pipeline code itself](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Jenkins-MF-pipeline-code-example#5-prepare-input-data-for-ptf)
+
 # Build Deployment Release
 
 When we say “Build”, we mean starting with source files produced by developers, and ending with things like installation packages that are ready for deployment.
