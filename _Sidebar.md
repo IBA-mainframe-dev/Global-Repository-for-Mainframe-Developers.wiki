@@ -6,7 +6,6 @@
 
 **SMP/E**
 * [How do I check if the APAR or the PTF installation?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/How-to-check-if-the-APAR-was-installed%3F)
-* [Automated build PTF via JCL + REXX template (IN PROGRESS)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Automated-build-PTF-via-JCL---REXX-template)
 * [JCL job to create SMP/e zones environment and user datasets](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-creating-SMPe-zones-environment-and-user-datasets)
 * [JCL job to customize SMP/e distribution zone environment](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-customizing-SMPe-distribution-zone-environment)
 * [JCL job to customize SMP/e global zone environment](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-customizing-SMPe-global-zone-environment)
@@ -16,6 +15,7 @@
 * [JCL job to install PTF in the SMP/e distribution libraries](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-installing-PTF-in-the-SMPe-distribution-libraries)
 * [JCL job for rejecting PTF to clean up the global zone](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-rejecting-PTF-to-clean-up-the-global-zone)
 * [JCL job for restoring PTF to clean up the target zone](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/JCL-job-for-restoring-PTF-to-clean-up-the-target-zone)
+* [Automated build PTF via JCL + REXX template (IN PROGRESS)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Automated-build-PTF-via-JCL---REXX-template)
 * [What should I do if RECEIVE ends with RC=12?](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/What-should-you-do-if-RECEIVE-ends-with-RC=12%3F)
 
 **Mainframe automation solutions and best practices**
@@ -24,7 +24,6 @@
 * [Jenkins plug in solution for running JCL jobs](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Jenkins-plug-in-solution-(IBM-z-OS-Connector)-for-running-JCL-jobs-and-manage-SCLM-on-mainframes)
 * [Mainframe troubleshooting platform - APPULSE](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Mainframe-troubleshooting-platform---APPULSE)
 * [Azure DevOps with MF (IN PROGRESS)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Azure-DevOps-with-MF-(IN-PROGRESS))
-* [SCLM to z/OS Git migration automated scenario (COMING SOON, STAY TUNED)]()
 * [Zigi](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Zigi)
 
 **z/OS DevOps scripts**
