@@ -26,8 +26,8 @@ And to give you a comprehensive approach to mainframe DevOps, we will try to cov
   * [How to Use ZIGI ISPF Git Interface and Git for z/OS to Bring “One Push Button” to Mainframe](#how-to-use-zigi-ispf-git-interface-and-git-for-zos-to-bring-one-push-button-to-mainframe)
   * [Jenkins MF pipeline code example](#jenkins-mf-pipeline-code-example)
 * [**Build Deployment Release**](#build-deployment-release)
-  * [IBM z/OS Connector Jenkins plugin](#ibm-zos-connector-jenkins-plugin)
   * [Shell scripts](#shell-scripts)
+  * [IBM z/OS Connector Jenkins plugin](#ibm-zos-connector-jenkins-plugin)
   * [Automated PTF building using REXX script](#automated-ptf-building-using-rexx-script)
 * [**Test**](#test)
 	* [How to Use Jira and GitLab for z/OS Test Automation and TestLink Test Management System Integration](#how-to-use-jira-and-gitlab-for-zos-test-automation-and-testlink-test-management-system-integration)
@@ -176,9 +176,7 @@ This plugin uses an FTP connection to IBM z/OS LPAR. Most often, it is used to r
 
 **Here’s the official z/OS Connector plugin Jenkins hub:** [https://plugins.jenkins.io/zos-connector/](https://plugins.jenkins.io/zos-connector/)
 
-**Installation**
-
-To install this plugin, use our modified .hpi (source) file. With it, you will open Jenkins and then switch to the "Manage Jenkins" tab, then to "Manage Plugins" (System Configuration) -> "Advanced" tab -> "Upload Plugin" section.
+In our example, we didn't use this plugin due to limitations in its use. Because shell scripts for similar tasks are a more versatile and easily extensible solution. However, you can also use this plugin instead of the shell scripts we use.
 
 **Here’s configuration steps and other information about the z/OS Connector:**
 [https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Jenkins-plug-in-solution-(IBM-z-OS-Connector)-for-running-JCL-jobs-and-manage-SCLM-on-mainframes](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Jenkins-plug-in-solution-(IBM-z-OS-Connector)-for-running-JCL-jobs-and-manage-SCLM-on-mainframes)
