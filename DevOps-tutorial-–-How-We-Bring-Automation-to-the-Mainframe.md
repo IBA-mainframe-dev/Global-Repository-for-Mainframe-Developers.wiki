@@ -311,6 +311,7 @@ And here’s a guide to try out the product: [https://docs.sonarqube.org/latest/
 [https://docs.sonarqube.org/latest/setup/install-server/](https://docs.sonarqube.org/latest/setup/install-server/)
 
 **Here’s a separate article about SonarQube installation and usage:** 
+
 https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/blob/master/zOS%20System%20operating/Mainframe%20automation%20solutions%20and%20best%20practices/SonarQube/README.md
 
 [**Back to table of contents**](#table-of-contents-how-to-bring-devops-and-automation-to-mainframe)
