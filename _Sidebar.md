@@ -20,6 +20,7 @@
 
 **Mainframe automation solutions and best practices**
 * [Mainframe DevOps tutorial – How We Bring DevOps and Automation to Mainframe](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/DevOps-tutorial-%E2%80%93-How-We-Bring-Automation-to-the-Mainframe)
+* [Jenkins MF pipeline code example](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Jenkins-MF-pipeline-code-example)
 * [Jenkins plug in solution for running JCL jobs](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Jenkins-plug-in-solution-(IBM-z-OS-Connector)-for-running-JCL-jobs-and-manage-SCLM-on-mainframes)
 * [Mainframe troubleshooting platform - APPULSE](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Mainframe-troubleshooting-platform---APPULSE)
 * [Azure DevOps with MF (IN PROGRESS)](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Azure-DevOps-with-MF-(IN-PROGRESS))
