@@ -133,7 +133,9 @@ Pipeline consists of 13 stages. Each stage is responsible for a specific scope o
 
 By clicking on the link below you can read a separate article on setting up and Jenkins pipeline creation, in which we tried to describe the entire process, the necessary stages and how they work:
 
-[**A detailed article of environment creation, all the necessary dependencies and the Jenkins pipeline code itself**](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Jenkins-MF-pipeline-code-example#5-prepare-input-data-for-ptf)
+[**A detailed article of environment creation, all the necessary dependencies and the Jenkins pipeline code itself**](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/Jenkins-MF-pipeline-code-example)
+
+[**Back to table of contents**](#table-of-contents-how-to-bring-devops-and-automation-to-mainframe)
 
 # Build Deployment Release
 
