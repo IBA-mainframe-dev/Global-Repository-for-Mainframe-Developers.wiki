@@ -186,7 +186,7 @@ In our example, we didn't use this plugin due to limitations in its use. Because
 You can also automate some repetitive parts of code development for mainframe by writing REXX scripts, and using them in JCLs are part of the pipeline. In our case, we save time and eliminate careless mistakes by automating the process of building the PTF dataset.
 
 **Here’s our REXX script template:**
-[https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/REXX-script-for-buillding-PTF](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/REXX-script-for-buillding-PTF)
+[https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/REXX-script-for-buillding-PTF](https://github.com/IBA-mainframe-dev/Global-Repository-for-Mainframe-Developers/wiki/REXX-script-for-buillding-PTF) (IN PROGRESS, COMING SOON)
 
 [**Back to table of contents**](#table-of-contents-how-to-bring-devops-and-automation-to-mainframe)
 
